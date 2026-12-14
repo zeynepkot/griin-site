@@ -12,8 +12,8 @@ backend:
     deleteMedia: "Görsel silindi: {{path}}"
 
 locale: tr
-site_url: https://griin.com.tr
-display_url: https://griin.com.tr
+site_url: https://merry-kheer-8849a8.netlify.app
+display_url: https://merry-kheer-8849a8.netlify.app
 logo_url: /favicon.svg
 
 media_folder: static/img/uploads
