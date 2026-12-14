@@ -108,6 +108,7 @@ collections:
   - name: pages
     label: Sayfalar
     editor: {preview: false}
+    i18n: true
     files:
       - name: home
         label: Ana sayfa
@@ -349,6 +350,7 @@ collections:
   - name: settings
     label: Genel ayarlar
     editor: {preview: false}
+    i18n: true
     files:
       - name: settings
         label: İletişim, linkler ve logo
