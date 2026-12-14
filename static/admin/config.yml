@@ -60,7 +60,7 @@ collections:
       - label: "Besin değerleri (100 g için)"
         name: nutrition
         widget: object
-        i18n: duplicate
+        i18n: true
         fields:
           - {label: "Enerji (kcal)", name: kcal, widget: number, value_type: float}
           - {label: "Yağ (g)", name: fat, widget: number, value_type: float}
@@ -259,7 +259,7 @@ collections:
             name: stores
             widget: list
             required: false
-            i18n: duplicate
+            i18n: true
             fields:
               - {label: "Mağaza adı", name: name, widget: string}
               - {label: "Şehir / ilçe", name: city, widget: string}
