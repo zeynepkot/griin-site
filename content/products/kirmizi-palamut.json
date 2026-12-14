@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 6,
+    "url_slug": "kirmizi-palamut",
+    "name": "Kırmızı Palamut",
+    "latin": "Lactuca sativa var. acephala",
+    "short": "Meşe yaprağını andıran, kırmızımsı-bronz tonlu marul.",
+    "description": "Meşe yaprağına benzeyen uzun, dilimli yapraklarıyla tanınan marul çeşidi. Bronz-kırmızı tonları ve çıtır dokusuyla salatalarda dikkat çeker.",
+    "seo_description": "Griin kırmızı palamut: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze kırmızı palamut. 100 g paket.",
+    "image": "/img/product-kirmizi-palamut.svg",
+    "uses": [
+      "Salata",
+      "Tabak süslemesi"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 gün",
+    "usage_note": "Yıkamadan tüketilir",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "marullar"
+  },
+  "en": {
+    "order": 6,
+    "url_slug": "red-oakleaf-lettuce",
+    "name": "Red Oakleaf Lettuce",
+    "latin": "Lactuca sativa var. acephala",
+    "short": "Oak-shaped lettuce leaves in bronzy-red tones.",
+    "description": "Known for its elongated, lobed leaves resembling oak leaves. Its bronze-red hue and crisp bite stand out in any salad bowl.",
+    "seo_description": "Griin red oakleaf lettuce: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
+    "image": "/img/product-kirmizi-palamut.svg",
+    "uses": [
+      "Salads",
+      "Plate garnish"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 days",
+    "usage_note": "Ready to eat, no washing",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "marullar"
+  }
+}

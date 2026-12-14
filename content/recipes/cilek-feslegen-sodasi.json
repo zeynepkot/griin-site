@@ -1,0 +1,28 @@
+{
+  "tr": {
+    "order": 4,
+    "url_slug": "cilek-feslegen-sodasi",
+    "category": "İÇECEK",
+    "time": "5 dk",
+    "time_minutes": 5,
+    "serves": "1 kişilik",
+    "title": "Çilek-Fesleğen Sodası",
+    "intro": "CHIBI'nin tatlılığı, fesleğenin ferahlığıyla buluşuyor. İki kardeş marka, tek bardak.",
+    "image": "",
+    "ingredients": ["6–8 CHIBI çilek", "4–5 yaprak Griin fesleğen", "Yarım limon suyu", "1 tatlı kaşığı bal", "Soda", "Buz"],
+    "steps": ["Çilek, fesleğen, limon suyu ve balı bir bardakta hafifçe ezin.", "Buzu ekleyin, üzerine sodayı yavaşça doldurun.", "Fesleğen yaprağıyla süsleyip hemen servis edin."]
+  },
+  "en": {
+    "order": 4,
+    "url_slug": "strawberry-basil-soda",
+    "category": "DRINKS",
+    "time": "5 min",
+    "time_minutes": 5,
+    "serves": "Serves 1",
+    "title": "Strawberry Basil Soda",
+    "intro": "CHIBI's sweetness meets basil's freshness. Two sister brands, one glass.",
+    "image": "",
+    "ingredients": ["6–8 CHIBI strawberries", "4–5 leaves Griin basil", "Juice of half a lemon", "1 teaspoon honey", "Soda water", "Ice"],
+    "steps": ["Gently muddle the strawberries, basil, lemon juice and honey in a glass.", "Add ice and top slowly with soda water.", "Garnish with a basil leaf and serve right away."]
+  }
+}

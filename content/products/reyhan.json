@@ -1,0 +1,48 @@
+{
+  "tr": {
+    "order": 11,
+    "url_slug": "reyhan",
+    "name": "Reyhan",
+    "latin": "Ocimum basilicum",
+    "short": "Fesleğenin daha keskin aromalı, ince yapraklı çeşidi.",
+    "description": "Fesleğen ailesinden, daha küçük ve ince yapraklarıyla ayrılan, keskin ve ferahlatıcı aromaya sahip bir ot. Türk mutfağında salata ve mezelerin yanında sıkça sofraya gelir.",
+    "seo_description": "Griin reyhan: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze reyhan. 100 g paket.",
+    "image": "/img/product-reyhan.svg",
+    "uses": [
+      "Mezeler",
+      "Salata",
+      "Garnitür",
+      "Kokteyl"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "5 gün",
+    "usage_note": "Yıkamadan tüketilir · Serin yerde saklayın",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "otlar"
+  },
+  "en": {
+    "order": 11,
+    "url_slug": "reyhan-basil",
+    "name": "Reyhan Basil",
+    "latin": "Ocimum basilicum",
+    "short": "A more pungent, narrow-leaved basil variety.",
+    "description": "A basil-family herb with smaller, slender leaves and a sharp, refreshing aroma. A familiar companion to salads and meze in Turkish cuisine.",
+    "seo_description": "Griin reyhan basil: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
+    "image": "/img/product-reyhan.svg",
+    "uses": [
+      "Meze",
+      "Salads",
+      "Garnish",
+      "Cocktails"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "5 days",
+    "usage_note": "Ready to eat, no washing · Keep cool",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "otlar"
+  }
+}

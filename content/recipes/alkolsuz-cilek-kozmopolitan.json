@@ -1,0 +1,28 @@
+{
+  "tr": {
+    "order": 6,
+    "url_slug": "alkolsuz-cilek-kozmopolitan",
+    "category": "İÇECEK",
+    "time": "5 dk",
+    "time_minutes": 5,
+    "serves": "1 kişilik",
+    "title": "Alkolsüz Çilek Kozmopolitan",
+    "intro": "Klasik kozmopolitanın alkolsüz, CHIBI çilekli hali. Şık bir kadehte servis edin.",
+    "image": "",
+    "ingredients": ["6–8 CHIBI çilek", "4–5 yemek kaşığı kızılcık (cranberry) suyu", "Yarım misket limonu suyu", "Soda", "Buz"],
+    "steps": ["Çilekleri kızılcık suyu ve misket limonu suyuyla blenderdan geçirin.", "Buzlu bir kadehe süzün, üzerine sodayı tamamlayın.", "İnce bir çilek dilimiyle süsleyip servis edin."]
+  },
+  "en": {
+    "order": 6,
+    "url_slug": "virgin-strawberry-cosmopolitan",
+    "category": "DRINKS",
+    "time": "5 min",
+    "time_minutes": 5,
+    "serves": "Serves 1",
+    "title": "Virgin Strawberry Cosmopolitan",
+    "intro": "A non-alcoholic take on the classic cosmopolitan, with CHIBI strawberries. Serve it up in a nice glass.",
+    "image": "",
+    "ingredients": ["6–8 CHIBI strawberries", "4–5 tablespoons cranberry juice", "Juice of half a lime", "Soda water", "Ice"],
+    "steps": ["Blend the strawberries with cranberry juice and lime juice.", "Strain over ice into a glass and top with soda water.", "Garnish with a thin strawberry slice and serve."]
+  }
+}

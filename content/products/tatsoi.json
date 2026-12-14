@@ -1,0 +1,46 @@
+{
+  "tr": {
+    "order": 14,
+    "url_slug": "tatsoi",
+    "name": "Tatsoi",
+    "latin": "Brassica rapa var. narinosa",
+    "short": "Koyu yeşil, kaşık şeklinde yapraklara sahip Asya yeşilliği.",
+    "description": "Kaşık biçimli, koyu yeşil yaprakları gül desenine benzer şekilde dizilen bir Asya yeşilliği. Hafif hardalımsı bir tadı vardır; çiğ ya da hafif soteleyerek tüketilebilir.",
+    "seo_description": "Griin tatsoi: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze tatsoi. 100 g paket.",
+    "image": "/img/product-tatsoi.svg",
+    "uses": [
+      "Salata",
+      "Sote",
+      "Çorba"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 gün",
+    "usage_note": "Yıkamadan tüketilir",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "asya-yesillikleri"
+  },
+  "en": {
+    "order": 14,
+    "url_slug": "tatsoi",
+    "name": "Tatsoi",
+    "latin": "Brassica rapa var. narinosa",
+    "short": "Dark green, spoon-shaped leafy Asian green.",
+    "description": "An Asian green whose dark, spoon-shaped leaves form a rosette pattern. Carries a mild mustardy note; enjoy it raw or lightly sautéed.",
+    "seo_description": "Griin tatsoi: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
+    "image": "/img/product-tatsoi.svg",
+    "uses": [
+      "Salads",
+      "Sautés",
+      "Soups"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 days",
+    "usage_note": "Ready to eat, no washing",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "asya-yesillikleri"
+  }
+}

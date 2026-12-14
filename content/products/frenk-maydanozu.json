@@ -1,0 +1,46 @@
+{
+  "tr": {
+    "order": 16,
+    "url_slug": "frenk-maydanozu",
+    "name": "Frenk Maydanozu",
+    "latin": "Petroselinum crispum var. neapolitanum",
+    "short": "Düz yapraklı, yoğun aromalı maydanoz çeşidi.",
+    "description": "Kıvırcık maydanoza göre daha yoğun aromalı, düz yapraklı bir çeşit. Tabbule, soslar ve birçok yemeğin üzerine taze serpilerek kullanılır.",
+    "seo_description": "Griin frenk maydanozu: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze frenk maydanozu. 100 g paket.",
+    "image": "/img/product-frenk-maydanozu.svg",
+    "uses": [
+      "Tabbule",
+      "Sos",
+      "Garnitür"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 gün",
+    "usage_note": "Yıkamadan tüketilir",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "otlar"
+  },
+  "en": {
+    "order": 16,
+    "url_slug": "flat-leaf-parsley",
+    "name": "Flat-Leaf Parsley",
+    "latin": "Petroselinum crispum var. neapolitanum",
+    "short": "Flat-leaved parsley with a pronounced, fresh aroma.",
+    "description": "More aromatic than curly parsley, with flat leaves. A staple in tabbouleh, sauces, and as a fresh finishing touch on many dishes.",
+    "seo_description": "Griin flat-leaf parsley: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
+    "image": "/img/product-frenk-maydanozu.svg",
+    "uses": [
+      "Tabbouleh",
+      "Sauces",
+      "Garnish"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 days",
+    "usage_note": "Ready to eat, no washing",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "otlar"
+  }
+}

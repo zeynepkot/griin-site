@@ -1,0 +1,154 @@
+{
+  "tr": {
+    "seo_title": "Griin | Yıkamadan tüketilen pestisitsiz yeşillikler",
+    "seo_description": "Antalya'daki topraksız seramızda pestisit kullanmadan yetiştirdiğimiz, yıkamadan tüketebileceğin paketli mizuna, kale ve daha fazlası.",
+    "hero_eyebrow": "Antalya'dan · topraksız sera yeşillikleri",
+    "hero_title_before": "Paketi aç, ",
+    "hero_title_highlight": "tabağa",
+    "hero_title_after": " koy.",
+    "hero_text": "Griin yeşillikleri pestisitsiz yetişir, temiz bir serada toplanır ve paketlenir. Yıkamana gerek yok, sadece afiyetle ye.",
+    "hero_image": "/img/hero-placeholder.svg",
+    "hero_image_alt": "Taze Griin mizuna demeti",
+    "hero_tag_1": "Pestisit kullanılmaz",
+    "hero_tag_2": "Yıkamadan tüketilir",
+    "hero_cta_primary": "Ürünleri gör",
+    "promise": [
+      {
+        "icon": "→",
+        "title": "Taze hasat, güvenli yolculuk",
+        "text": "Soğuk zincirle paketlenir; nereye gönderirsek gönderelim tazeliğini korur."
+      },
+      {
+        "icon": "↻",
+        "title": "Az su, daha sürdürülebilir",
+        "text": "Topraksız sistemde su kapalı devrede dolaşır; geleneksel tarıma göre çok daha azı kullanılır."
+      },
+      {
+        "icon": "✓",
+        "title": "Şeffaf ve izlenebilir",
+        "text": "Hangi serada, nasıl yetiştiğini her zaman biliyoruz."
+      }
+    ],
+    "story_eyebrow": "Biz kimiz",
+    "story_big": "Biz bir aileyiz. Antalya'da çilek yetiştirirken fark ettik ki insanlar yeşilliğe de aynı özeni hak ediyor.",
+    "story_paragraphs": [
+      "2025'te Kumluca'daki topraksız seramızda CHIBI çileklerimizi yetiştirmeye başladık. Ardından Döşemealtı'nda yalnızca yeşilliklere ayrılmış ikinci seramızı kurduk. Griin böyle doğdu.",
+      "Market rafında yeşillik almanın bir derdi var: ayıkla, yıka, kurula, yine de içine kum kaçmış mı diye düşün. Griin'de bu dert yok. Yapraklarımız toprağa hiç değmiyor, pestisit görmüyor ve paketine temiz giriyor.",
+      "Az ama iyi yetiştiriyoruz. Her yaprağın nereden geldiğini biliyoruz."
+    ],
+    "story_sign": "Griin ailesi, Antalya",
+    "greenhouse_eyebrow": "Seramız",
+    "greenhouse_title": "Toprak yok, telaş yok.",
+    "greenhouse_text": "Bitkilerimiz besin çözeltisiyle beslenen kanallarda, kontrollü bir serada büyür. Akdeniz güneşi bol, gerisini biz ayarlıyoruz.",
+    "steps": [
+      {
+        "label": "TOHUM",
+        "title": "Temiz başlangıç",
+        "text": "Tohumlar toprak yerine temiz bir ortamda filizlenir."
+      },
+      {
+        "label": "BÜYÜME",
+        "title": "Topraksız kanallar",
+        "text": "Kökler ihtiyaç duydukları suyu ve besini doğrudan alır."
+      },
+      {
+        "label": "HASAT",
+        "title": "Tam zamanında",
+        "text": "Yaprak en lezzetli ve en gevrek olduğu anda toplanır."
+      },
+      {
+        "label": "PAKET",
+        "title": "Beklemeden",
+        "text": "Seradan çıkan yeşillik paketlenir, soğukta sana gelir."
+      }
+    ],
+    "products_eyebrow": "Ürünlerimiz",
+    "products_title": "Bugün seradan çıkanlar.",
+    "recipes_eyebrow": "Tarifler",
+    "recipes_title": "Yıkama faslını atla, doğrudan başla.",
+    "business_title": "Restoran, otel ya da market misin?",
+    "business_text": "Mutfağına her hafta aynı kalitede, yıkamaya gerek olmayan yeşillik. Hacmini söyle, sana özel teklif hazırlayalım.",
+    "business_cta": "Teklif iste",
+    "sister_eyebrow": "Kardeş markamız",
+    "sister_title": "CHIBI çilekleriyle tanıştın mı?",
+    "sister_text": "Griin'i yetiştiren ailenin Kumluca'daki seramızda, aynı özenle yetişen çileklerimiz.",
+    "sister_cta": "CHIBI'ye git",
+    "products_text": "19 çeşit taze yeşillik yetiştiriyoruz; işte bugün öne çıkanlardan birkaçı."
+  },
+  "en": {
+    "seo_title": "Griin | Pesticide-free greens, no washing needed",
+    "seo_description": "Packaged mizuna, kale and more, grown soil-free in our Antalya greenhouse without pesticides. Open the pack and eat — no washing needed.",
+    "hero_eyebrow": "From Antalya · soil-free greenhouse greens",
+    "hero_title_before": "Open the pack, ",
+    "hero_title_highlight": "plate",
+    "hero_title_after": " it.",
+    "hero_text": "Griin greens grow without pesticides and are harvested and packed in a clean greenhouse. No washing needed — just enjoy.",
+    "hero_image": "/img/hero-placeholder.svg",
+    "hero_image_alt": "A fresh bunch of Griin mizuna",
+    "hero_tag_1": "No pesticides",
+    "hero_tag_2": "Ready to eat",
+    "hero_cta_primary": "See products",
+    "promise": [
+      {
+        "icon": "→",
+        "title": "Fresh harvest, safe journey",
+        "text": "Packed in the cold chain, so it stays fresh wherever we ship it."
+      },
+      {
+        "icon": "↻",
+        "title": "Less water, more sustainable",
+        "text": "Water circulates in a closed loop in our soil-free system — far less is used than in traditional farming."
+      },
+      {
+        "icon": "✓",
+        "title": "Transparent and traceable",
+        "text": "We always know which greenhouse it grew in, and how."
+      }
+    ],
+    "story_eyebrow": "Who we are",
+    "story_big": "We're a family. While growing strawberries in Antalya, we realised greens deserve the same care.",
+    "story_paragraphs": [
+      "In 2025 we started growing our CHIBI strawberries in our soil-free greenhouse in Kumluca. Then we built a second greenhouse in Döşemealtı dedicated to greens. That's how Griin was born.",
+      "Buying greens from the supermarket comes with chores: sort, wash, dry, and still wonder if there's sand inside. Not with Griin. Our leaves never touch soil, never see pesticides and go into the pack clean.",
+      "We grow less, but better. We know where every leaf comes from."
+    ],
+    "story_sign": "The Griin family, Antalya",
+    "greenhouse_eyebrow": "Our greenhouse",
+    "greenhouse_title": "No soil, no fuss.",
+    "greenhouse_text": "Our plants grow in channels fed with a nutrient solution, inside a controlled greenhouse. The Mediterranean sun does the rest.",
+    "steps": [
+      {
+        "label": "SEED",
+        "title": "A clean start",
+        "text": "Seeds sprout in a clean medium instead of soil."
+      },
+      {
+        "label": "GROWTH",
+        "title": "Soil-free channels",
+        "text": "Roots take the water and nutrients they need directly."
+      },
+      {
+        "label": "HARVEST",
+        "title": "Right on time",
+        "text": "Leaves are picked when they're at their tastiest and crispest."
+      },
+      {
+        "label": "PACK",
+        "title": "Without delay",
+        "text": "Greens leave the greenhouse packed and reach you cold."
+      }
+    ],
+    "products_eyebrow": "Our products",
+    "products_title": "Fresh from the greenhouse.",
+    "recipes_eyebrow": "Recipes",
+    "recipes_title": "Skip the washing, start cooking.",
+    "business_title": "Running a restaurant, hotel or store?",
+    "business_text": "Consistent, wash-free greens for your kitchen every week. Tell us your volume and we'll prepare a tailored quote.",
+    "business_cta": "Request a quote",
+    "sister_eyebrow": "Our sister brand",
+    "sister_title": "Have you met CHIBI strawberries?",
+    "sister_text": "Strawberries grown with the same care by the family behind Griin, in our Kumluca greenhouse.",
+    "sister_cta": "Visit CHIBI",
+    "products_text": "We grow 19 varieties of fresh greens — here are a few of today's picks."
+  }
+}

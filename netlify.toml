@@ -1,0 +1,25 @@
+[build]
+  command = "python3 build.py"
+  publish = "dist"
+
+# Eski adreslerden yeni adreslere yönlendirme gerekirse buraya ekleyin:
+# [[redirects]]
+#   from = "/eski-adres"
+#   to = "/yeni-adres/"
+#   status = 301
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

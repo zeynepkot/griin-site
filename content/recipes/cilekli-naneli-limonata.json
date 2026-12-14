@@ -1,0 +1,28 @@
+{
+  "tr": {
+    "order": 8,
+    "url_slug": "cilekli-naneli-limonata",
+    "category": "İÇECEK",
+    "time": "5 dk",
+    "time_minutes": 5,
+    "serves": "2 kişilik",
+    "title": "Çilekli Naneli Limonata",
+    "intro": "Naneyle buluşan CHIBI çileği, limonatayı bambaşka bir yere taşıyor.",
+    "image": "",
+    "ingredients": ["8–10 CHIBI çilek", "Bir avuç taze nane yaprağı", "2 limonun suyu", "2 yemek kaşığı bal ya da şeker", "3 su bardağı soğuk su", "Buz"],
+    "steps": ["Nane yapraklarını hafifçe ezin.", "Çileği blenderda püre haline getirip nane, limon suyu, bal ve suyla karıştırın.", "Buzla soğuk, isterseniz bir nane dalıyla süsleyerek servis edin."]
+  },
+  "en": {
+    "order": 8,
+    "url_slug": "strawberry-mint-lemonade",
+    "category": "DRINKS",
+    "time": "5 min",
+    "time_minutes": 5,
+    "serves": "Serves 2",
+    "title": "Strawberry Mint Lemonade",
+    "intro": "CHIBI strawberries meet fresh mint for a lemonade with a twist.",
+    "image": "",
+    "ingredients": ["8–10 CHIBI strawberries", "A handful of fresh mint leaves", "Juice of 2 lemons", "2 tablespoons honey or sugar", "3 cups cold water", "Ice"],
+    "steps": ["Lightly muddle the mint leaves.", "Blend the strawberries into a purée and mix with the mint, lemon juice, honey and water.", "Serve cold over ice, garnished with a mint sprig if you like."]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "tr": {
+    "seo_title": "İşletmeler için | Restoran, otel ve marketlere Griin yeşillik tedariki",
+    "seo_description": "Restoran, otel, kafe, catering ve marketler için düzenli, yıkama gerektirmeyen pestisitsiz yeşillik tedariki. Griin'den işletmenize özel teklif alın.",
+    "eyebrow": "İşletmeler için",
+    "title": "Mutfağına her hafta aynı kalite.",
+    "text": "Yıkama ve ayıklama yok, fire az, kalite her hafta aynı. Griin yeşillikleri profesyonel mutfakların iş yükünü hafifletir.",
+    "benefits": [
+      {"title": "Hazırlık süresi kısalır", "text": "Yıkama, ayıklama ve kurulama adımı ortadan kalkar. Personelin vakti tabağa kalır."},
+      {"title": "Daha az fire", "text": "Topraksız yetiştirme ve hızlı paketleme sayesinde yapraklar daha uzun süre canlı kalır."},
+      {"title": "Tutarlı kalite", "text": "Kontrollü serada yıl boyu aynı standartta üretim."},
+      {"title": "İzlenebilirlik", "text": "Her partinin hangi serada, ne zaman hasat edildiğini biliyoruz."}
+    ],
+    "segments": ["Restoranlar", "Oteller", "Kafeler", "Catering firmaları", "Market ve şarküteriler", "Distribütörler"],
+    "form_title": "Teklif iste",
+    "form_text": "Formu doldur, en geç iki iş günü içinde sana dönelim.",
+    "business_types": ["Restoran", "Otel", "Kafe", "Catering", "Market / Şarküteri", "Distribütör", "Diğer"],
+    "volumes": ["Haftada 5 kg'dan az", "Haftada 5–20 kg", "Haftada 20–50 kg", "Haftada 50 kg'dan fazla", "Henüz bilmiyorum"],
+    "labels": {
+      "company": "İşletme adı",
+      "name": "Ad soyad",
+      "type": "İşletme türü",
+      "city": "Şehir",
+      "volume": "Tahmini haftalık ihtiyaç",
+      "products": "İlgilendiğin ürünler",
+      "phone": "Telefon",
+      "email": "E-posta",
+      "message": "Not (teslimat günleri, özel istekler vb.)",
+      "select": "Seçiniz"
+    }
+  },
+  "en": {
+    "seo_title": "For business | Griin greens for restaurants, hotels and retailers",
+    "seo_description": "Reliable, wash-free, pesticide-free greens for restaurants, hotels, cafés, caterers and retailers. Request a tailored quote from Griin.",
+    "eyebrow": "For business",
+    "title": "The same quality in your kitchen, every week.",
+    "text": "No washing, no sorting, less waste and consistent quality. Griin greens take work off professional kitchens.",
+    "benefits": [
+      {"title": "Less prep time", "text": "No washing, sorting or drying. Your team's time goes into the plate."},
+      {"title": "Less waste", "text": "Soil-free growing and fast packing keep leaves fresh for longer."},
+      {"title": "Consistent quality", "text": "Year-round production to the same standard in a controlled greenhouse."},
+      {"title": "Traceability", "text": "We know which greenhouse every batch comes from and when it was harvested."}
+    ],
+    "segments": ["Restaurants", "Hotels", "Cafés", "Caterers", "Grocers and delis", "Distributors"],
+    "form_title": "Request a quote",
+    "form_text": "Fill in the form and we'll get back to you within two business days.",
+    "business_types": ["Restaurant", "Hotel", "Café", "Catering", "Grocery / Deli", "Distributor", "Other"],
+    "volumes": ["Under 5 kg per week", "5–20 kg per week", "20–50 kg per week", "Over 50 kg per week", "Not sure yet"],
+    "labels": {
+      "company": "Business name",
+      "name": "Full name",
+      "type": "Business type",
+      "city": "City",
+      "volume": "Estimated weekly volume",
+      "products": "Products you're interested in",
+      "phone": "Phone",
+      "email": "Email",
+      "message": "Notes (delivery days, special requests, etc.)",
+      "select": "Select"
+    }
+  }
+}

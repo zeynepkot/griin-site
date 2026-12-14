@@ -1,0 +1,28 @@
+{
+  "tr": {
+    "order": 2,
+    "url_slug": "yesil-sabah-smoothie",
+    "category": "KAHVALTI",
+    "time": "5 dk",
+    "time_minutes": 5,
+    "serves": "1 kişilik",
+    "title": "Yeşil sabah smoothie",
+    "intro": "Tatsoi'yi yıkamakla uğraşmadan blender'a at. Sabah telaşına en uygun tarif.",
+    "image": "",
+    "ingredients": ["2 avuç Griin tatsoi", "1 muz, yarım yeşil elma", "1 su bardağı süt ya da yoğurt", "1 tatlı kaşığı bal"],
+    "steps": ["Tüm malzemeleri blender'a koy.", "Pürüzsüz olana kadar 40–60 saniye çek.", "İstersen buzla soğuk servis et."]
+  },
+  "en": {
+    "order": 2,
+    "url_slug": "green-morning-smoothie",
+    "category": "BREAKFAST",
+    "time": "5 min",
+    "time_minutes": 5,
+    "serves": "Serves 1",
+    "title": "Green morning smoothie",
+    "intro": "Throw the tatsoi into the blender without washing it. Made for busy mornings.",
+    "image": "",
+    "ingredients": ["2 handfuls Griin tatsoi", "1 banana, half a green apple", "1 cup milk or yoghurt", "1 teaspoon honey"],
+    "steps": ["Put everything into the blender.", "Blend for 40–60 seconds until smooth.", "Serve cold, over ice if you like."]
+  }
+}

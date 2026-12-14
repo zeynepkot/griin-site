@@ -1,0 +1,46 @@
+{
+  "tr": {
+    "order": 19,
+    "url_slug": "mibuna",
+    "name": "Mibuna",
+    "latin": "Brassica rapa var. japonica",
+    "short": "Mizunanın kesilmemiş, kaşık yapraklı yakın akrabası.",
+    "description": "Mizuna ile aynı aileden gelen, ama kesikli değil düz kenarlı, kaşık biçimli yapraklarıyla ayrılan hafif hardalımsı bir Asya yeşilliği. Salata ve sotelerde kullanılır.",
+    "seo_description": "Griin mibuna: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze mibuna. 100 g paket.",
+    "image": "/img/product-mibuna.svg",
+    "uses": [
+      "Salata",
+      "Sote",
+      "Smoothie"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 gün",
+    "usage_note": "Yıkamadan tüketilir",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "asya-yesillikleri"
+  },
+  "en": {
+    "order": 19,
+    "url_slug": "mibuna",
+    "name": "Mibuna",
+    "latin": "Brassica rapa var. japonica",
+    "short": "Mizuna's spoon-leaved, uncut-leaf relative.",
+    "description": "A close relative of mizuna from the same family, distinguished by its smooth-edged, spoon-shaped leaves rather than serrated ones. Mildly peppery; good in salads and sautés.",
+    "seo_description": "Griin mibuna: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
+    "image": "/img/product-mibuna.svg",
+    "uses": [
+      "Salads",
+      "Sautés",
+      "Smoothies"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 days",
+    "usage_note": "Ready to eat, no washing",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "asya-yesillikleri"
+  }
+}

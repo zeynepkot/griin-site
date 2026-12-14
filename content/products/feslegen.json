@@ -1,0 +1,48 @@
+{
+  "tr": {
+    "order": 9,
+    "url_slug": "feslegen",
+    "name": "Fesleğen",
+    "latin": "Ocimum basilicum",
+    "short": "Yoğun aromalı, İtalyan ve Akdeniz mutfağının vazgeçilmez otu.",
+    "description": "Tatlımsı ve biraz karabiberimsi aromasıyla bilinen fesleğen; pesto, salata ve domatesli yemeklerde sıkça kullanılır. En iyi aromasını taze, pişirmenin sonunda eklendiğinde verir.",
+    "seo_description": "Griin fesleğen: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze fesleğen. 100 g paket.",
+    "image": "/img/product-feslegen.svg",
+    "uses": [
+      "Pesto",
+      "Salata",
+      "Domatesli yemekler",
+      "Kokteyl"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "5 gün",
+    "usage_note": "Yıkamadan tüketilir · Serin yerde saklayın",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "otlar"
+  },
+  "en": {
+    "order": 9,
+    "url_slug": "basil",
+    "name": "Basil",
+    "latin": "Ocimum basilicum",
+    "short": "Aromatic herb essential to Italian and Mediterranean cooking.",
+    "description": "Known for its sweet, slightly peppery aroma, basil is a staple in pesto, salads and tomato-based dishes. Best added fresh, at the end of cooking, to preserve its flavor.",
+    "seo_description": "Griin basil: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
+    "image": "/img/product-feslegen.svg",
+    "uses": [
+      "Pesto",
+      "Salads",
+      "Tomato dishes",
+      "Cocktails"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "5 days",
+    "usage_note": "Ready to eat, no washing · Keep cool",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "otlar"
+  }
+}

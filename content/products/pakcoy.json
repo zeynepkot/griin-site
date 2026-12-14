@@ -1,0 +1,46 @@
+{
+  "tr": {
+    "order": 13,
+    "url_slug": "pakcoy",
+    "name": "Pakçoy",
+    "latin": "Brassica rapa subsp. chinensis",
+    "short": "Beyaz sapları ve koyu yeşil yapraklarıyla Asya mutfağının yıldızı.",
+    "description": "Çıtır beyaz sapları ve yumuşak koyu yeşil yapraklarıyla Asya mutfağında wok ve çorbaların vazgeçilmezi. Hafif tatlımsı, mineral bir lezzeti vardır.",
+    "seo_description": "Griin pakçoy: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze pakçoy. 100 g paket.",
+    "image": "/img/product-pakcoy.svg",
+    "uses": [
+      "Wok",
+      "Çorba",
+      "Sote"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 gün",
+    "usage_note": "Yıkamadan tüketilir",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "asya-yesillikleri"
+  },
+  "en": {
+    "order": 13,
+    "url_slug": "bok-choy",
+    "name": "Bok Choy",
+    "latin": "Brassica rapa subsp. chinensis",
+    "short": "Asian green with crisp white stalks and dark green leaves.",
+    "description": "With crisp white stalks and tender dark green leaves, bok choy is a staple of stir-fries and soups in Asian cooking. Carries a mild, slightly sweet, mineral flavor.",
+    "seo_description": "Griin bok choy: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
+    "image": "/img/product-pakcoy.svg",
+    "uses": [
+      "Stir-fry",
+      "Soups",
+      "Sautés"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 days",
+    "usage_note": "Ready to eat, no washing",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "asya-yesillikleri"
+  }
+}

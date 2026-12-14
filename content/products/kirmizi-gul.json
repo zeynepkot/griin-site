@@ -1,0 +1,46 @@
+{
+  "tr": {
+    "order": 3,
+    "url_slug": "kirmizi-gul",
+    "name": "Kırmızı Gül",
+    "latin": "Lactuca sativa var. crispa",
+    "short": "Gül yapraklı, kırmızımsı tonlarda dekoratif marul.",
+    "description": "Yeşil gülün kırmızı tonlu kardeşi; uç kısımlarındaki bordo renk salatalara görsel zenginlik katar. Lezzeti hafif ve yumuşaktır.",
+    "seo_description": "Griin kırmızı gül: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze kırmızı gül. 100 g paket.",
+    "image": "/img/product-kirmizi-gul.svg",
+    "uses": [
+      "Salata",
+      "Tabak süslemesi",
+      "Sandviç"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 gün",
+    "usage_note": "Yıkamadan tüketilir",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "marullar"
+  },
+  "en": {
+    "order": 3,
+    "url_slug": "red-rosette-lettuce",
+    "name": "Red Rosette Lettuce",
+    "latin": "Lactuca sativa var. crispa",
+    "short": "Decorative reddish lettuce with rounded, rose-like leaves.",
+    "description": "The red-toned sibling of green rosette lettuce; its burgundy-tipped leaves add color to any plate. Mild in flavor with a tender bite.",
+    "seo_description": "Griin red rosette lettuce: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
+    "image": "/img/product-kirmizi-gul.svg",
+    "uses": [
+      "Salads",
+      "Plate garnish",
+      "Sandwiches"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 days",
+    "usage_note": "Ready to eat, no washing",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "marullar"
+  }
+}

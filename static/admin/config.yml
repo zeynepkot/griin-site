@@ -1,0 +1,427 @@
+# Griin yönetim paneli (Decap CMS) ayarları
+# Kurulumda yalnızca aşağıdaki "repo" satırını kendi GitHub kullanıcı adınla değiştir.
+backend:
+  name: github
+  repo: zeynepkot/griin-site
+  branch: main
+  commit_messages:
+    create: "{{collection}}: “{{slug}}” eklendi"
+    update: "{{collection}}: “{{slug}}” güncellendi"
+    delete: "{{collection}}: “{{slug}}” silindi"
+    uploadMedia: "Görsel yüklendi: {{path}}"
+    deleteMedia: "Görsel silindi: {{path}}"
+
+locale: tr
+site_url: https://griin.com.tr
+display_url: https://griin.com.tr
+logo_url: /favicon.svg
+
+media_folder: static/img/uploads
+public_folder: /img/uploads
+
+i18n:
+  structure: single_file
+  locales: [tr, en]
+  default_locale: tr
+
+collections:
+  # ---------------- ÜRÜNLER ----------------
+  - name: products
+    label: Ürünler
+    label_singular: Ürün
+    folder: content/products
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{fields.url_slug}}"
+    identifier_field: name
+    summary: "{{name}} · {{weight}}"
+    i18n: true
+    fields:
+      - {label: "Sıra (küçük olan önce görünür)", name: order, widget: number, value_type: int, default: 10, i18n: duplicate}
+      - {label: "Ürün adı", name: name, widget: string, i18n: true}
+      - {label: "Adres (URL) kısmı", name: url_slug, widget: string, hint: "Küçük harf, Türkçe karakter ve boşluk olmadan. Örn: roka", i18n: true}
+      - {label: "Latince ad", name: latin, widget: string, required: false, i18n: duplicate}
+      - {label: "Kısa açıklama (kartta görünür)", name: short, widget: string, i18n: true}
+      - {label: "Uzun açıklama", name: description, widget: text, i18n: true}
+      - {label: "Google açıklaması (en fazla 160 karakter)", name: seo_description, widget: text, pattern: ['^[\s\S]{0,160}$', "En fazla 160 karakter"], i18n: true}
+      - {label: "Fotoğraf", name: image, widget: image, hint: "Kare, en az 1200×1200 px, JPG önerilir", i18n: duplicate}
+      - label: "Kullanım alanları"
+        name: uses
+        widget: list
+        field: {label: "Kullanım", name: use, widget: string}
+        i18n: true
+      - {label: "Gramaj", name: weight, widget: string, i18n: true}
+      - {label: "Saklama koşulu", name: storage, widget: string, i18n: true}
+      - {label: "Raf ömrü", name: shelf_life, widget: string, i18n: true}
+      - {label: "Kullanım notu", name: usage_note, widget: string, required: false, i18n: true}
+      - {label: "Besin değerleri tablosunu göster", name: show_nutrition, widget: boolean, default: false, hint: "Yalnızca laboratuvar analizi kesinleşince aç.", i18n: duplicate}
+      - label: "Besin değerleri (100 g için)"
+        name: nutrition
+        widget: object
+        i18n: duplicate
+        fields:
+          - {label: "Enerji (kcal)", name: kcal, widget: number, value_type: float}
+          - {label: "Yağ (g)", name: fat, widget: number, value_type: float}
+          - {label: "Karbonhidrat (g)", name: carb, widget: number, value_type: float}
+          - {label: "Şekerler (g)", name: sugar, widget: number, value_type: float}
+          - {label: "Lif (g)", name: fiber, widget: number, value_type: float}
+          - {label: "Protein (g)", name: protein, widget: number, value_type: float}
+          - {label: "Tuz (g)", name: salt, widget: number, value_type: float}
+
+  # ---------------- TARİFLER ----------------
+  - name: recipes
+    label: Tarifler
+    label_singular: Tarif
+    folder: content/recipes
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{fields.url_slug}}"
+    identifier_field: title
+    summary: "{{title}} · {{time}}"
+    i18n: true
+    fields:
+      - {label: "Sıra", name: order, widget: number, value_type: int, default: 10, i18n: duplicate}
+      - {label: "Tarif adı", name: title, widget: string, i18n: true}
+      - {label: "Adres (URL) kısmı", name: url_slug, widget: string, hint: "Küçük harf, boşluk yerine tire", i18n: true}
+      - {label: "Kategori", name: category, widget: string, hint: "Örn: SALATA", i18n: true}
+      - {label: "Süre (yazı)", name: time, widget: string, hint: "Örn: 10 dk", i18n: true}
+      - {label: "Süre (dakika, sayı)", name: time_minutes, widget: number, value_type: int, i18n: duplicate}
+      - {label: "Kaç kişilik", name: serves, widget: string, i18n: true}
+      - {label: "Giriş metni", name: intro, widget: text, i18n: true}
+      - {label: "Fotoğraf (isteğe bağlı)", name: image, widget: image, required: false, i18n: duplicate}
+      - label: "Malzemeler"
+        name: ingredients
+        widget: list
+        field: {label: "Malzeme", name: item, widget: string}
+        i18n: true
+      - label: "Yapılışı (adım adım)"
+        name: steps
+        widget: list
+        field: {label: "Adım", name: step, widget: text}
+        i18n: true
+
+  # ---------------- SAYFALAR ----------------
+  - name: pages
+    label: Sayfalar
+    editor: {preview: false}
+    files:
+      - name: home
+        label: Ana sayfa
+        file: content/pages/home.json
+        format: json
+        i18n: true
+        fields:
+          - {label: "Google başlığı (en fazla 60 karakter)", name: seo_title, widget: string, i18n: true}
+          - {label: "Google açıklaması (en fazla 160 karakter)", name: seo_description, widget: text, i18n: true}
+          - {label: "Üst küçük yazı", name: hero_eyebrow, widget: string, i18n: true}
+          - {label: "Başlık: vurgudan önce", name: hero_title_before, widget: string, i18n: true}
+          - {label: "Başlık: vurgulu kelime", name: hero_title_highlight, widget: string, i18n: true}
+          - {label: "Başlık: vurgudan sonra", name: hero_title_after, widget: string, i18n: true}
+          - {label: "Giriş metni", name: hero_text, widget: text, i18n: true}
+          - {label: "Ana görsel", name: hero_image, widget: image, i18n: duplicate}
+          - {label: "Ana görsel açıklaması (alt metin)", name: hero_image_alt, widget: string, i18n: true}
+          - {label: "Görsel etiketi 1", name: hero_tag_1, widget: string, i18n: true}
+          - {label: "Görsel etiketi 2", name: hero_tag_2, widget: string, i18n: true}
+          - {label: "Ana buton", name: hero_cta_primary, widget: string, i18n: true}
+          - label: "Söz kutuları (yeşil şerit)"
+            name: promise
+            widget: list
+            i18n: true
+            fields:
+              - {label: "Simge", name: icon, widget: string}
+              - {label: "Başlık", name: title, widget: string}
+              - {label: "Metin", name: text, widget: text}
+          - {label: "Hikâye: küçük başlık", name: story_eyebrow, widget: string, i18n: true}
+          - {label: "Hikâye: büyük cümle", name: story_big, widget: text, i18n: true}
+          - label: "Hikâye: paragraflar"
+            name: story_paragraphs
+            widget: list
+            field: {label: "Paragraf", name: p, widget: text}
+            i18n: true
+          - {label: "Hikâye: imza", name: story_sign, widget: string, i18n: true}
+          - {label: "Sera: küçük başlık", name: greenhouse_eyebrow, widget: string, i18n: true}
+          - {label: "Sera: başlık", name: greenhouse_title, widget: string, i18n: true}
+          - {label: "Sera: metin", name: greenhouse_text, widget: text, i18n: true}
+          - label: "Sera adımları"
+            name: steps
+            widget: list
+            i18n: true
+            fields:
+              - {label: "Etiket", name: label, widget: string}
+              - {label: "Başlık", name: title, widget: string}
+              - {label: "Metin", name: text, widget: text}
+          - {label: "Ürünler: küçük başlık", name: products_eyebrow, widget: string, i18n: true}
+          - {label: "Ürünler: başlık", name: products_title, widget: string, i18n: true}
+          - {label: "Ürünler: metin (çeşit sayısından bahsedebilirsin)", name: products_text, widget: text, required: false, i18n: true}
+          - {label: "Tarifler: küçük başlık", name: recipes_eyebrow, widget: string, i18n: true}
+          - {label: "Tarifler: başlık", name: recipes_title, widget: string, i18n: true}
+          - {label: "İşletmeler bandı: başlık", name: business_title, widget: string, i18n: true}
+          - {label: "İşletmeler bandı: metin", name: business_text, widget: text, i18n: true}
+          - {label: "İşletmeler bandı: buton", name: business_cta, widget: string, i18n: true}
+          - {label: "CHIBI bandı: küçük başlık", name: sister_eyebrow, widget: string, i18n: true}
+          - {label: "CHIBI bandı: başlık", name: sister_title, widget: string, i18n: true}
+          - {label: "CHIBI bandı: metin", name: sister_text, widget: text, i18n: true}
+          - {label: "CHIBI bandı: buton", name: sister_cta, widget: string, i18n: true}
+
+      - name: about
+        label: Hikayemiz
+        file: content/pages/about.json
+        format: json
+        i18n: true
+        fields:
+          - {label: "Google başlığı", name: seo_title, widget: string, i18n: true}
+          - {label: "Google açıklaması", name: seo_description, widget: text, i18n: true}
+          - {label: "Küçük başlık", name: eyebrow, widget: string, i18n: true}
+          - {label: "Başlık", name: title, widget: string, i18n: true}
+          - {label: "Giriş metni", name: intro, widget: text, i18n: true}
+          - label: "Paragraflar"
+            name: paragraphs
+            widget: list
+            field: {label: "Paragraf", name: p, widget: text}
+            i18n: true
+          - {label: "İmza", name: sign, widget: string, i18n: true}
+          - {label: "CHIBI bandı: küçük başlık", name: sister_eyebrow, widget: string, i18n: true}
+          - {label: "CHIBI bandı: başlık", name: sister_title, widget: string, i18n: true}
+          - {label: "CHIBI bandı: metin", name: sister_text, widget: text, i18n: true}
+          - {label: "CHIBI bandı: buton", name: sister_cta, widget: string, i18n: true}
+          - {label: "Alt bant: başlık", name: cta_title, widget: string, i18n: true}
+
+      - name: business
+        label: İşletmeler için (B2B)
+        file: content/pages/business.json
+        format: json
+        i18n: true
+        fields:
+          - {label: "Google başlığı", name: seo_title, widget: string, i18n: true}
+          - {label: "Google açıklaması", name: seo_description, widget: text, i18n: true}
+          - {label: "Küçük başlık", name: eyebrow, widget: string, i18n: true}
+          - {label: "Başlık", name: title, widget: string, i18n: true}
+          - {label: "Giriş metni", name: text, widget: text, i18n: true}
+          - label: "Avantajlar"
+            name: benefits
+            widget: list
+            i18n: true
+            fields:
+              - {label: "Başlık", name: title, widget: string}
+              - {label: "Metin", name: text, widget: text}
+          - label: "Hedef işletmeler"
+            name: segments
+            widget: list
+            field: {label: "İşletme türü", name: s, widget: string}
+            i18n: true
+          - {label: "Form başlığı", name: form_title, widget: string, i18n: true}
+          - {label: "Form açıklaması", name: form_text, widget: text, i18n: true}
+          - label: "Formdaki işletme türleri"
+            name: business_types
+            widget: list
+            field: {label: "Seçenek", name: o, widget: string}
+            i18n: true
+          - label: "Formdaki hacim seçenekleri"
+            name: volumes
+            widget: list
+            field: {label: "Seçenek", name: o, widget: string}
+            i18n: true
+          - label: "Form alan adları"
+            name: labels
+            widget: object
+            collapsed: true
+            i18n: true
+            fields:
+              - {label: "İşletme adı", name: company, widget: string}
+              - {label: "Ad soyad", name: name, widget: string}
+              - {label: "İşletme türü", name: type, widget: string}
+              - {label: "Şehir", name: city, widget: string}
+              - {label: "Hacim", name: volume, widget: string}
+              - {label: "Ürünler", name: products, widget: string}
+              - {label: "Telefon", name: phone, widget: string}
+              - {label: "E-posta", name: email, widget: string}
+              - {label: "Not", name: message, widget: string}
+              - {label: "Seçiniz", name: select, widget: string}
+
+      - name: buy
+        label: Nereden alınır (B2C)
+        file: content/pages/buy.json
+        format: json
+        i18n: true
+        fields:
+          - {label: "Google başlığı", name: seo_title, widget: string, i18n: true}
+          - {label: "Google açıklaması", name: seo_description, widget: text, i18n: true}
+          - {label: "Küçük başlık", name: eyebrow, widget: string, i18n: true}
+          - {label: "Başlık", name: title, widget: string, i18n: true}
+          - {label: "Giriş metni", name: text, widget: text, i18n: true}
+          - {label: "Satış noktaları başlığı", name: stores_title, widget: string, i18n: true}
+          - {label: "Satış noktası yokken görünen yazı", name: stores_empty, widget: text, i18n: true}
+          - label: "Satış noktaları"
+            name: stores
+            widget: list
+            required: false
+            i18n: duplicate
+            fields:
+              - {label: "Mağaza adı", name: name, widget: string}
+              - {label: "Şehir / ilçe", name: city, widget: string}
+              - {label: "Adres", name: address, widget: string, required: false}
+              - {label: "Google Maps linki", name: map_url, widget: string, required: false}
+          - {label: "WhatsApp kutusu: başlık", name: whatsapp_title, widget: string, i18n: true}
+          - {label: "WhatsApp kutusu: metin", name: whatsapp_text, widget: text, i18n: true}
+          - {label: "WhatsApp kutusu: buton", name: whatsapp_cta, widget: string, i18n: true}
+          - {label: "WhatsApp hazır mesajı", name: whatsapp_message, widget: string, i18n: true}
+          - {label: "Mağaza kutusu: başlık", name: shop_title, widget: string, i18n: true}
+          - {label: "Mağaza kutusu: metin", name: shop_text, widget: text, i18n: true}
+          - {label: "Mağaza kutusu: buton", name: shop_cta, widget: string, i18n: true}
+          - {label: "Mağaza kutusu: 'Yakında' etiketi", name: shop_soon, widget: string, i18n: true}
+          - {label: "Teslimat notu", name: delivery_note, widget: text, i18n: true}
+
+      - name: products_page
+        label: Ürünler sayfası (giriş)
+        file: content/pages/products.json
+        format: json
+        i18n: true
+        fields:
+          - {label: "Google başlığı", name: seo_title, widget: string, i18n: true}
+          - {label: "Google açıklaması", name: seo_description, widget: text, i18n: true}
+          - {label: "Küçük başlık", name: eyebrow, widget: string, i18n: true}
+          - {label: "Başlık", name: title, widget: string, i18n: true}
+          - {label: "Metin", name: text, widget: text, i18n: true}
+          - {label: "'Yakında' kartı: küçük başlık", name: soon_eyebrow, widget: string, i18n: true}
+          - {label: "'Yakında' kartı: başlık", name: soon_title, widget: string, i18n: true}
+          - {label: "'Yakında' kartı: metin", name: soon_text, widget: text, i18n: true}
+
+      - name: recipes_page
+        label: Tarifler sayfası (giriş)
+        file: content/pages/recipes.json
+        format: json
+        i18n: true
+        fields:
+          - {label: "Google başlığı", name: seo_title, widget: string, i18n: true}
+          - {label: "Google açıklaması", name: seo_description, widget: text, i18n: true}
+          - {label: "Küçük başlık", name: eyebrow, widget: string, i18n: true}
+          - {label: "Başlık", name: title, widget: string, i18n: true}
+          - {label: "Metin", name: text, widget: text, i18n: true}
+
+      - name: contact
+        label: İletişim sayfası
+        file: content/pages/contact.json
+        format: json
+        i18n: true
+        fields:
+          - {label: "Google başlığı", name: seo_title, widget: string, i18n: true}
+          - {label: "Google açıklaması", name: seo_description, widget: text, i18n: true}
+          - {label: "Küçük başlık", name: eyebrow, widget: string, i18n: true}
+          - {label: "Başlık", name: title, widget: string, i18n: true}
+          - {label: "Metin", name: text, widget: text, i18n: true}
+          - label: "Form alan adları"
+            name: labels
+            widget: object
+            collapsed: true
+            i18n: true
+            fields:
+              - {label: "Ad soyad", name: name, widget: string}
+              - {label: "E-posta", name: email, widget: string}
+              - {label: "Mesaj", name: message, widget: string}
+
+      - name: privacy
+        label: KVKK / Gizlilik
+        file: content/pages/privacy.json
+        format: json
+        i18n: true
+        fields:
+          - {label: "Google başlığı", name: seo_title, widget: string, i18n: true}
+          - {label: "Google açıklaması", name: seo_description, widget: text, i18n: true}
+          - {label: "Başlık", name: title, widget: string, i18n: true}
+          - {label: "Güncelleme tarihi", name: updated, widget: string, i18n: true}
+          - {label: "Metin", name: body, widget: markdown, buttons: [bold, link, heading-two, bulleted-list, quote], editor_components: [], i18n: true}
+
+      - name: thanks
+        label: Form sonrası teşekkür sayfası
+        file: content/pages/thanks.json
+        format: json
+        i18n: true
+        fields:
+          - {label: "Sekme başlığı", name: seo_title, widget: string, i18n: true}
+          - {label: "Başlık", name: title, widget: string, i18n: true}
+          - {label: "Metin", name: text, widget: text, i18n: true}
+
+  # ---------------- GENEL AYARLAR ----------------
+  - name: settings
+    label: Genel ayarlar
+    editor: {preview: false}
+    files:
+      - name: settings
+        label: İletişim, linkler ve logo
+        file: content/settings.json
+        format: json
+        i18n: true
+        fields:
+          - {label: "Site adresi", name: site_url, widget: string, hint: "Örn: https://griin.com.tr (sonunda / olmadan)", i18n: duplicate}
+          - {label: "Marka adı", name: brand, widget: string, i18n: duplicate}
+          - {label: "Şirket unvanı (alt bilgide)", name: company, widget: string, i18n: duplicate}
+          - {label: "Logo (SVG veya PNG)", name: logo, widget: image, required: false, hint: "Boş bırakılırsa 'griin' yazısı görünür", i18n: duplicate}
+          - {label: "CHIBI logosu (menüdeki rozet için)", name: chibi_logo, widget: image, required: false, hint: "Boş bırakılırsa menüde yazı olarak 'CHIBI' görünür", i18n: duplicate}
+          - {label: "E-posta", name: email, widget: string, i18n: duplicate}
+          - {label: "Telefon", name: phone, widget: string, required: false, i18n: duplicate}
+          - {label: "WhatsApp numarası", name: whatsapp, widget: string, required: false, hint: "Ülke koduyla, boşluksuz: 905321234567", i18n: duplicate}
+          - {label: "Instagram kullanıcı adı", name: instagram, widget: string, required: false, i18n: duplicate}
+          - {label: "CHIBI sitesi linki", name: chibi_url, widget: string, required: false, hint: "Boşsa CHIBI bandı gizlenir", i18n: duplicate}
+          - {label: "Online mağaza linki (Shopify/Ikas)", name: shop_url, widget: string, required: false, hint: "Boşsa 'Yakında' yazar", i18n: duplicate}
+          - {label: "Paylaşım görseli (1200×630 JPG/PNG)", name: og_image, widget: image, i18n: duplicate}
+          - {label: "Varsayılan Google açıklaması", name: default_description, widget: text, i18n: true}
+          - {label: "Alt bilgi notu", name: footer_note, widget: string, i18n: true}
+          - label: "Site geneli yazılar (menü, butonlar)"
+            name: ui
+            widget: object
+            collapsed: true
+            i18n: true
+            fields:
+              - {label: "Menü: Ürünler", name: nav_products, widget: string}
+              - {label: "Menü: Tarifler", name: nav_recipes, widget: string}
+              - {label: "Menü: İşletmeler için", name: nav_business, widget: string}
+              - {label: "Menü: Nereden alınır", name: nav_buy, widget: string}
+              - {label: "Menü: İletişim", name: nav_contact, widget: string}
+              - {label: "Menü: KVKK", name: nav_privacy, widget: string}
+              - {label: "Menü: Hikayemiz", name: nav_about, widget: string}
+              - {label: "Menü: CHIBI linki", name: nav_chibi, widget: string}
+              - {label: "Dil butonu", name: lang_switch, widget: string}
+              - {label: "Dil butonu açıklaması", name: lang_switch_label, widget: string}
+              - {label: "Sepete ekle butonu", name: cart_add, widget: string}
+              - {label: "Sepet (erişilebilirlik etiketi)", name: cart_aria, widget: string}
+              - {label: "Sepet paneli başlığı", name: cart_title, widget: string}
+              - {label: "Sepet notu (en fazla 5 vb.)", name: cart_note, widget: string}
+              - {label: "Sepet boşken yazısı", name: cart_empty, widget: string}
+              - {label: "WhatsApp'tan sipariş butonu", name: cart_whatsapp, widget: string}
+              - {label: "Tema değiştir butonu (erişilebilirlik etiketi)", name: theme_toggle, widget: string}
+              - {label: "Kapat", name: close, widget: string}
+              - {label: "Çerez bandı metni", name: cookie_text, widget: string}
+              - {label: "Çerez bandı buton", name: cookie_accept, widget: string}
+              - {label: "Bülten formu etiketi (ekran okuyucu için)", name: newsletter_label, widget: string}
+              - {label: "Bülten formu placeholder", name: newsletter_placeholder, widget: string}
+              - {label: "Bülten formu buton", name: newsletter_cta, widget: string}
+              - {label: "Detaylar", name: details, widget: string}
+              - {label: "paket", name: pack, widget: string}
+              - {label: "Nereden alırım butonu", name: where_to_buy, widget: string}
+              - {label: "İşletme teklif butonu", name: for_business, widget: string}
+              - {label: "Tüm ürünler", name: all_products, widget: string}
+              - {label: "Tüm tarifler", name: all_recipes, widget: string}
+              - {label: "Nasıl yapılır", name: how_to, widget: string}
+              - {label: "Malzemeler", name: ingredients, widget: string}
+              - {label: "Besin değerleri başlığı", name: nutrition_title, widget: string}
+              - {label: "100 g için", name: per_100g, widget: string}
+              - {label: "Enerji", name: energy, widget: string}
+              - {label: "Yağ", name: fat, widget: string}
+              - {label: "Karbonhidrat", name: carb, widget: string}
+              - {label: "Şekerler", name: sugar, widget: string}
+              - {label: "Lif", name: fiber, widget: string}
+              - {label: "Protein", name: protein, widget: string}
+              - {label: "Tuz", name: salt, widget: string}
+              - {label: "Kullanım", name: usage, widget: string}
+              - {label: "Gönder", name: send, widget: string}
+              - {label: "KVKK onay metni", name: consent, widget: text}
+              - {label: "zorunlu", name: required, widget: string}
+              - {label: "Ana sayfaya dön", name: back_home, widget: string}
+              - {label: "404 başlığı", name: not_found_title, widget: string}
+              - {label: "404 metni", name: not_found_text, widget: string}
+              - {label: "İçeriğe geç", name: skip, widget: string}
+              - {label: "Menü", name: menu, widget: string}

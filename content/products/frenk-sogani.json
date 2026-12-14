@@ -1,0 +1,46 @@
+{
+  "tr": {
+    "order": 17,
+    "url_slug": "frenk-sogani",
+    "name": "Frenk Soğanı",
+    "latin": "Allium schoenoprasum",
+    "short": "İnce, uzun yapraklı hafif soğan aromalı ot.",
+    "description": "İnce ve uzun yapraklarıyla soğanı andıran hafif bir aroma veren frenk soğanı; omlet, çorba ve soslara taze doğranarak eklenir.",
+    "seo_description": "Griin frenk soğanı: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze frenk soğanı. 100 g paket.",
+    "image": "/img/product-frenk-sogani.svg",
+    "uses": [
+      "Omlet",
+      "Çorba",
+      "Sos"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "5 gün",
+    "usage_note": "Yıkamadan tüketilir · Kullanmadan önce ince doğrayın",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "otlar"
+  },
+  "en": {
+    "order": 17,
+    "url_slug": "chives",
+    "name": "Chives",
+    "latin": "Allium schoenoprasum",
+    "short": "Thin, grass-like herb with a mild onion aroma.",
+    "description": "With its thin, grass-like blades, chives bring a mild onion note to omelets, soups and sauces when finely chopped and added fresh.",
+    "seo_description": "Griin chives: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
+    "image": "/img/product-frenk-sogani.svg",
+    "uses": [
+      "Omelets",
+      "Soups",
+      "Sauces"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "5 days",
+    "usage_note": "Ready to eat, no washing · Chop finely before use",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "otlar"
+  }
+}

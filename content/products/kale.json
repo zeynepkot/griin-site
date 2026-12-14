@@ -1,0 +1,46 @@
+{
+  "tr": {
+    "order": 12,
+    "url_slug": "kale",
+    "name": "Kale (Kırmızı-Yeşil)",
+    "latin": "Brassica oleracea var. sabellica",
+    "short": "Kıvırcık, besin değeri yüksek lahana ailesinden yeşillik.",
+    "description": "Kıvırcık ve sert yapılı yapraklarıyla bilinen kale, kırmızı ve yeşil tonlarıyla sofralara renk katar. Salatada çiğ tüketilebildiği gibi hafifçe soteleyerek de hazırlanabilir.",
+    "seo_description": "Griin kale (kırmızı-yeşil): topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze kale (kırmızı-yeşil). 100 g paket.",
+    "image": "/img/product-kale.svg",
+    "uses": [
+      "Salata",
+      "Sote",
+      "Smoothie"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "7 gün",
+    "usage_note": "Yıkamadan tüketilir",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "guclu-yesillikler"
+  },
+  "en": {
+    "order": 12,
+    "url_slug": "kale-red-green",
+    "name": "Kale (Red & Green)",
+    "latin": "Brassica oleracea var. sabellica",
+    "short": "Curly, nutrient-dense leafy green from the cabbage family.",
+    "description": "Known for its curly, sturdy leaves, kale comes in red and green tones that add color to any dish. Enjoy it raw in salads or lightly sautéed.",
+    "seo_description": "Griin kale (red & green): grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
+    "image": "/img/product-kale.svg",
+    "uses": [
+      "Salads",
+      "Sautés",
+      "Smoothies"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "7 days",
+    "usage_note": "Ready to eat, no washing",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "guclu-yesillikler"
+  }
+}

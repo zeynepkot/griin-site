@@ -1,0 +1,40 @@
+{
+  "tr": {
+    "seo_title": "Nereden alınır | Griin satış noktaları ve sipariş",
+    "seo_description": "Griin yeşilliklerini nereden alabileceğini öğren: satış noktaları, WhatsApp'tan sipariş ve online mağaza.",
+    "eyebrow": "Nereden alınır",
+    "title": "Griin'i sofrana getir.",
+    "text": "Satış noktalarımızdan alabilir ya da doğrudan bize sipariş verebilirsin.",
+    "stores_title": "Satış noktaları",
+    "stores_empty": "Satış noktalarımızı çok yakında burada listeleyeceğiz. O zamana kadar bize WhatsApp'tan ya da iletişim formundan ulaşabilirsin.",
+    "stores": [],
+    "whatsapp_title": "WhatsApp'tan sipariş",
+    "whatsapp_text": "Teslimat bölgeleri ve günleri için bize yaz, siparişini birlikte planlayalım.",
+    "whatsapp_cta": "WhatsApp'tan yaz",
+    "whatsapp_message": "Merhaba, Griin yeşillikleri hakkında bilgi almak istiyorum.",
+    "shop_title": "Online mağaza",
+    "shop_text": "Online mağazamız hazırlanıyor. Açıldığında buradan doğrudan sipariş verebileceksin.",
+    "shop_cta": "Mağazaya git",
+    "shop_soon": "Yakında",
+    "delivery_note": "Griin taze bir ürün ve soğuk zincirde taşınır. Teslimat bölgelerimiz bu nedenle sınırlıdır."
+  },
+  "en": {
+    "seo_title": "Where to buy | Griin stockists and orders",
+    "seo_description": "Find out where to buy Griin greens: stockists, ordering via WhatsApp and our online shop.",
+    "eyebrow": "Where to buy",
+    "title": "Bring Griin to your table.",
+    "text": "Pick it up from our stockists or order directly from us.",
+    "stores_title": "Stockists",
+    "stores_empty": "We'll list our stockists here very soon. Until then, reach us on WhatsApp or through the contact form.",
+    "stores": [],
+    "whatsapp_title": "Order on WhatsApp",
+    "whatsapp_text": "Message us about delivery areas and days and we'll plan your order together.",
+    "whatsapp_cta": "Message on WhatsApp",
+    "whatsapp_message": "Hello, I'd like to know more about Griin greens.",
+    "shop_title": "Online shop",
+    "shop_text": "Our online shop is on its way. Once it opens, you'll be able to order directly here.",
+    "shop_cta": "Go to shop",
+    "shop_soon": "Coming soon",
+    "delivery_note": "Griin is a fresh product carried in the cold chain, so our delivery areas are limited."
+  }
+}

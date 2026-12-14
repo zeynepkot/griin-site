@@ -1,0 +1,28 @@
+{
+  "tr": {
+    "order": 50,
+    "url_slug": "taslak-icecek-1",
+    "category": "İÇECEK",
+    "time": "5 dk",
+    "time_minutes": 5,
+    "serves": "1 kişilik",
+    "title": "[Taslak] Yeni içecek tarifi",
+    "intro": "Bu bir taslak kart — CMS'ten başlığı, kategoriyi, malzemeleri ve adımları kendi tarifinle değiştirebilirsin. Boş kalırsa silinebilir.",
+    "image": "",
+    "ingredients": ["Malzeme 1", "Malzeme 2", "Malzeme 3"],
+    "steps": ["Adım 1: ne yapılacağını yaz.", "Adım 2.", "Adım 3."]
+  },
+  "en": {
+    "order": 50,
+    "url_slug": "draft-drink-1",
+    "category": "DRINKS",
+    "time": "5 min",
+    "time_minutes": 5,
+    "serves": "Serves 1",
+    "title": "[Draft] New drink recipe",
+    "intro": "This is a draft card — edit the title, category, ingredients and steps from the CMS with your own recipe. Delete if left empty.",
+    "image": "",
+    "ingredients": ["Ingredient 1", "Ingredient 2", "Ingredient 3"],
+    "steps": ["Step 1: describe what to do.", "Step 2.", "Step 3."]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tr": {
+    "order": 15,
+    "url_slug": "kuzu-kulagi",
+    "name": "Kuzu Kulağı",
+    "latin": "Rumex acetosa",
+    "short": "Mayhoş, limonsu tatlı sivri yapraklı yeşillik.",
+    "description": "Ekşimsi, limonu andıran tadıyla tanınan kuzu kulağı; çorbalarda, soslarda ve salatalarda az miktarda kullanılarak ferahlatıcı bir keskinlik katar.",
+    "seo_description": "Griin kuzu kulağı: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze kuzu kulağı. 100 g paket.",
+    "image": "/img/product-kuzu-kulagi.svg",
+    "uses": [
+      "Çorba",
+      "Sos",
+      "Salata",
+      "Kokteyl"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "5 gün",
+    "usage_note": "Yıkamadan tüketilir",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "otlar"
+  },
+  "en": {
+    "order": 15,
+    "url_slug": "sorrel",
+    "name": "Sorrel",
+    "latin": "Rumex acetosa",
+    "short": "Lemony, tangy leafy green with pointed leaves.",
+    "description": "Recognized for its tart, lemony flavor, sorrel adds a refreshing sharpness to soups, sauces and salads when used in small amounts.",
+    "seo_description": "Griin sorrel: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
+    "image": "/img/product-kuzu-kulagi.svg",
+    "uses": [
+      "Soups",
+      "Sauces",
+      "Salads",
+      "Cocktails"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "5 days",
+    "usage_note": "Ready to eat, no washing",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "otlar"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "tr": {
+    "seo_title": "İletişim | Griin",
+    "seo_description": "Griin ile iletişime geç: sorular, iş birlikleri ve geri bildirimler için bize yaz.",
+    "eyebrow": "İletişim",
+    "title": "Bize yaz.",
+    "text": "Soru, öneri ya da iş birliği fikri için formu doldur veya doğrudan e-posta gönder.",
+    "labels": {"name": "Ad soyad", "email": "E-posta", "message": "Mesajın"}
+  },
+  "en": {
+    "seo_title": "Contact | Griin",
+    "seo_description": "Get in touch with Griin for questions, partnerships and feedback.",
+    "eyebrow": "Contact",
+    "title": "Say hello.",
+    "text": "Fill in the form or email us directly with questions, ideas or partnership proposals.",
+    "labels": {"name": "Full name", "email": "Email", "message": "Your message"}
+  }
+}

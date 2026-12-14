@@ -1,0 +1,28 @@
+{
+  "tr": {
+    "order": 3,
+    "url_slug": "sarimsakli-kaleli-makarna",
+    "category": "ANA YEMEK",
+    "time": "15 dk",
+    "time_minutes": 15,
+    "serves": "2 kişilik",
+    "title": "Sarımsaklı kaleli makarna",
+    "intro": "Kale tavaya son anda girer, rengini ve dokusunu korur.",
+    "image": "",
+    "ingredients": ["200 g makarna", "1 paket Griin kale (kırmızı-yeşil)", "2 diş sarımsak, pul biber", "Zeytinyağı, rendelenmiş peynir"],
+    "steps": ["Makarnayı haşla, bir kepçe suyunu ayır.", "Sarımsağı zeytinyağında pul biberle kokusu çıkana kadar çevir.", "Makarna, kale ve haşlama suyunu ekle, kale yumuşayınca peynirle servis et."]
+  },
+  "en": {
+    "order": 3,
+    "url_slug": "garlic-kale-pasta",
+    "category": "MAIN",
+    "time": "15 min",
+    "time_minutes": 15,
+    "serves": "Serves 2",
+    "title": "Garlic kale pasta",
+    "intro": "The kale goes into the pan at the very end, so it keeps its colour and texture.",
+    "image": "",
+    "ingredients": ["200 g pasta", "1 pack Griin kale (red & green)", "2 garlic cloves, chilli flakes", "Olive oil, grated cheese"],
+    "steps": ["Boil the pasta and set aside a ladle of the cooking water.", "Fry the garlic and chilli flakes in olive oil until fragrant.", "Add the pasta, kale and cooking water; once the kale softens, serve with cheese."]
+  }
+}

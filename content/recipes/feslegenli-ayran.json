@@ -1,0 +1,28 @@
+{
+  "tr": {
+    "order": 9,
+    "url_slug": "feslegenli-ayran",
+    "category": "İÇECEK",
+    "time": "5 dk",
+    "time_minutes": 5,
+    "serves": "2 kişilik",
+    "title": "Fesleğenli Ayran",
+    "intro": "Klasik ayrana Griin fesleğeniyle hafif, aromatik bir dokunuş.",
+    "image": "",
+    "ingredients": ["2 su bardağı yoğurt", "1 su bardağı soğuk su", "5–6 yaprak Griin fesleğen", "Tuz"],
+    "steps": ["Fesleğen yapraklarını ince kıyın ya da havanda hafifçe dövün.", "Yoğurt, su ve tuzu köpürene kadar çırpın.", "Fesleğeni ekleyip buzla servis edin."]
+  },
+  "en": {
+    "order": 9,
+    "url_slug": "basil-ayran",
+    "category": "DRINKS",
+    "time": "5 min",
+    "time_minutes": 5,
+    "serves": "Serves 2",
+    "title": "Basil Ayran",
+    "intro": "A light, aromatic twist on classic ayran with Griin basil.",
+    "image": "",
+    "ingredients": ["2 cups yoghurt", "1 cup cold water", "5–6 leaves Griin basil", "Salt"],
+    "steps": ["Finely chop the basil, or lightly crush it in a mortar.", "Whisk the yoghurt, water and salt until frothy.", "Stir in the basil and serve over ice."]
+  }
+}

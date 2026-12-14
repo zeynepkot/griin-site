@@ -1,0 +1,28 @@
+{
+  "tr": {
+    "order": 1,
+    "url_slug": "mizuna-chibi-salatasi",
+    "category": "SALATA",
+    "time": "10 dk",
+    "time_minutes": 10,
+    "serves": "2 kişilik",
+    "title": "Mizuna ve CHIBI salatası",
+    "intro": "Mizunanın hafif hardal tadı, çileğin tatlılığıyla buluşuyor. İki kardeş marka, tek tabak.",
+    "image": "",
+    "ingredients": ["1 paket Griin mizuna", "8–10 CHIBI çilek", "Bir avuç ceviz, biraz beyaz peynir", "Zeytinyağı, nar ekşisi, karabiber"],
+    "steps": ["Mizunayı paketten doğrudan kâseye al.", "Çilekleri dörde böl, cevizleri hafifçe kavur.", "Zeytinyağı ve nar ekşisini çırp, servisten hemen önce gezdir."]
+  },
+  "en": {
+    "order": 1,
+    "url_slug": "mizuna-chibi-salad",
+    "category": "SALAD",
+    "time": "10 min",
+    "time_minutes": 10,
+    "serves": "Serves 2",
+    "title": "Mizuna and CHIBI salad",
+    "intro": "Mizuna's gentle mustard bite meets the sweetness of strawberries. Two sister brands, one plate.",
+    "image": "",
+    "ingredients": ["1 pack Griin mizuna", "8–10 CHIBI strawberries", "A handful of walnuts, some white cheese", "Olive oil, pomegranate molasses, black pepper"],
+    "steps": ["Tip the mizuna straight from the pack into a bowl.", "Quarter the strawberries and lightly toast the walnuts.", "Whisk the olive oil and pomegranate molasses and drizzle just before serving."]
+  }
+}

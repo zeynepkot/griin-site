@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 7,
+    "url_slug": "lolo-rosso",
+    "name": "Lolo Rosso",
+    "latin": "Lactuca sativa var. crispa",
+    "short": "Kıvırcık, mor-kırmızı uçlu İtalyan marul çeşidi.",
+    "description": "Sık kıvrımlı yapraklarının uçlarındaki koyu kırmızı-mor renkle tanınan İtalyan kökenli marul çeşidi. Hafif fındıksı lezzeti vardır.",
+    "seo_description": "Griin lolo rosso: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze lolo rosso. 100 g paket.",
+    "image": "/img/product-lolo-rosso.svg",
+    "uses": [
+      "Salata",
+      "Tabak süslemesi"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 gün",
+    "usage_note": "Yıkamadan tüketilir",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "marullar"
+  },
+  "en": {
+    "order": 7,
+    "url_slug": "lollo-rosso",
+    "name": "Lollo Rosso",
+    "latin": "Lactuca sativa var. crispa",
+    "short": "Curly Italian lettuce with deep red-purple tips.",
+    "description": "An Italian lettuce variety recognized by its tightly curled leaves with deep red-purple tips. Carries a subtle, nutty flavor.",
+    "seo_description": "Griin lollo rosso: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
+    "image": "/img/product-lolo-rosso.svg",
+    "uses": [
+      "Salads",
+      "Plate garnish"
+    ],
+    "weight": "100 g",
+    "storage": "+2 / +6 °C",
+    "shelf_life": "6 days",
+    "usage_note": "Ready to eat, no washing",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "marullar"
+  }
+}

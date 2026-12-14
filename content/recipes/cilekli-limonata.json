@@ -1,0 +1,28 @@
+{
+  "tr": {
+    "order": 7,
+    "url_slug": "cilekli-limonata",
+    "category": "İÇECEK",
+    "time": "5 dk",
+    "time_minutes": 5,
+    "serves": "2 kişilik",
+    "title": "Çilekli Limonata",
+    "intro": "CHIBI çileğiyle klasik limonatanın en ferahlatıcı hali.",
+    "image": "",
+    "ingredients": ["8–10 CHIBI çilek", "2 limonun suyu", "2 yemek kaşığı bal ya da şeker", "3 su bardağı soğuk su", "Buz"],
+    "steps": ["Çilekleri blenderda püre haline getirin.", "Limon suyu, bal ve suyu ekleyip karıştırın.", "Buzla soğuk servis edin."]
+  },
+  "en": {
+    "order": 7,
+    "url_slug": "strawberry-lemonade",
+    "category": "DRINKS",
+    "time": "5 min",
+    "time_minutes": 5,
+    "serves": "Serves 2",
+    "title": "Strawberry Lemonade",
+    "intro": "Classic lemonade gets its most refreshing twist with CHIBI strawberries.",
+    "image": "",
+    "ingredients": ["8–10 CHIBI strawberries", "Juice of 2 lemons", "2 tablespoons honey or sugar", "3 cups cold water", "Ice"],
+    "steps": ["Blend the strawberries into a purée.", "Stir in the lemon juice, honey and water.", "Serve cold over ice."]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "tr": {
+    "order": 5,
+    "url_slug": "kuzu-kulagi-kokteyli",
+    "category": "İÇECEK",
+    "time": "5 dk",
+    "time_minutes": 5,
+    "serves": "1 kişilik",
+    "title": "Kuzu Kulağı Kokteyli",
+    "intro": "Kuzu kulağının mayhoş, limonsu tadı ferahlatıcı bir yudumluğa dönüşüyor.",
+    "image": "",
+    "ingredients": ["6–7 yaprak Griin kuzu kulağı", "Yarım limon suyu", "1 tatlı kaşığı bal", "Tonik ya da soda", "Buz"],
+    "steps": ["Kuzu kulağı yapraklarını limon suyu ve balla bir bardakta hafifçe ezin.", "Buzu ekleyin, tonik ya da sodayla tamamlayın.", "Taze bir yaprakla süsleyip hemen servis edin."]
+  },
+  "en": {
+    "order": 5,
+    "url_slug": "sorrel-spritz",
+    "category": "DRINKS",
+    "time": "5 min",
+    "time_minutes": 5,
+    "serves": "Serves 1",
+    "title": "Sorrel Spritz",
+    "intro": "Sorrel's tangy, lemony bite turns into a refreshing sip.",
+    "image": "",
+    "ingredients": ["6–7 leaves Griin sorrel", "Juice of half a lemon", "1 teaspoon honey", "Tonic or soda water", "Ice"],
+    "steps": ["Muddle the sorrel leaves with lemon juice and honey in a glass.", "Add ice and top with tonic or soda water.", "Garnish with a fresh leaf and serve right away."]
+  }
+}
