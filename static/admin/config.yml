@@ -47,6 +47,7 @@ collections:
       - {label: "Uzun açıklama", name: description, widget: text, i18n: true}
       - {label: "Google açıklaması (en fazla 160 karakter)", name: seo_description, widget: text, pattern: ['^[\s\S]{0,160}$', "En fazla 160 karakter"], i18n: true}
       - {label: "Fotoğraf", name: image, widget: image, hint: "Kare, en az 1200×1200 px, JPG önerilir", i18n: duplicate}
+      - {label: "Yeşil Kale fotoğrafı (yalnızca Kale için)", name: second_image, widget: image, required: false, i18n: duplicate}
       - label: "Kullanım alanları"
         name: uses
         widget: list
@@ -65,7 +66,7 @@ collections:
           - {label: "Enerji (kcal)", name: kcal, widget: number, value_type: float}
           - {label: "Yağ (g)", name: fat, widget: number, value_type: float}
           - {label: "Karbonhidrat (g)", name: carb, widget: number, value_type: float}
-          - {label: "Şekerler (g)", name: sugar, widget: number, value_type: float}
+          - {label: "Şekerler (g)", name: sugar, widget: number, value_type: float, required: false}
           - {label: "Lif (g)", name: fiber, widget: number, value_type: float}
           - {label: "Protein (g)", name: protein, widget: number, value_type: float}
           - {label: "Tuz (g)", name: salt, widget: number, value_type: float}
