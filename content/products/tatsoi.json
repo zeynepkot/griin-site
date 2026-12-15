@@ -7,7 +7,7 @@
     "short": "Koyu yeşil, kaşık şeklinde yapraklara sahip Asya yeşilliği.",
     "description": "Kaşık biçimli, koyu yeşil yaprakları gül desenine benzer şekilde dizilen bir Asya yeşilliği. Hafif hardalımsı bir tadı vardır; çiğ ya da hafif soteleyerek tüketilebilir.",
     "seo_description": "Griin tatsoi: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze tatsoi. 100 g paket.",
-    "image": "/img/product-tatsoi.svg",
+    "image": "/img/griin-tatsoi.jpg",
     "uses": [
       "Salata",
       "Sote",
@@ -17,8 +17,15 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 gün",
     "usage_note": "Yıkamadan tüketilir",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 12,
+      "fat": 0.2,
+      "carb": 2.2,
+      "fiber": 1.9,
+      "protein": 1.3,
+      "salt": 0.1
+    },
     "group": "asya-yesillikleri"
   },
   "en": {
@@ -29,7 +36,7 @@
     "short": "Dark green, spoon-shaped leafy Asian green.",
     "description": "An Asian green whose dark, spoon-shaped leaves form a rosette pattern. Carries a mild mustardy note; enjoy it raw or lightly sautéed.",
     "seo_description": "Griin tatsoi: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
-    "image": "/img/product-tatsoi.svg",
+    "image": "/img/griin-tatsoi.jpg",
     "uses": [
       "Salads",
       "Sautés",
@@ -39,8 +46,15 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 days",
     "usage_note": "Ready to eat, no washing",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 12,
+      "fat": 0.2,
+      "carb": 2.2,
+      "fiber": 1.9,
+      "protein": 1.3,
+      "salt": 0.1
+    },
     "group": "asya-yesillikleri"
   }
 }

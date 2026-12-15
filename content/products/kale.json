@@ -7,7 +7,7 @@
     "short": "Kıvırcık, besin değeri yüksek lahana ailesinden yeşillik.",
     "description": "Kıvırcık ve sert yapılı yapraklarıyla bilinen kale, kırmızı ve yeşil tonlarıyla sofralara renk katar. Salatada çiğ tüketilebildiği gibi hafifçe soteleyerek de hazırlanabilir.",
     "seo_description": "Griin kale (kırmızı-yeşil): topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze kale (kırmızı-yeşil). 100 g paket.",
-    "image": "/img/product-kale.svg",
+    "image": "/img/griin-kale.jpg",
     "uses": [
       "Salata",
       "Sote",
@@ -17,9 +17,18 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "7 gün",
     "usage_note": "Yıkamadan tüketilir",
-    "show_nutrition": false,
-    "nutrition": {},
-    "group": "guclu-yesillikler"
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 35,
+      "fat": 1.49,
+      "carb": 4.42,
+      "sugar": 0.99,
+      "fiber": 4.1,
+      "protein": 2.92,
+      "salt": 0.1325
+    },
+    "group": "guclu-yesillikler",
+    "second_image": "/img/griin-kale-yesil.jpg"
   },
   "en": {
     "order": 12,
@@ -29,7 +38,7 @@
     "short": "Curly, nutrient-dense leafy green from the cabbage family.",
     "description": "Known for its curly, sturdy leaves, kale comes in red and green tones that add color to any dish. Enjoy it raw in salads or lightly sautéed.",
     "seo_description": "Griin kale (red & green): grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
-    "image": "/img/product-kale.svg",
+    "image": "/img/griin-kale.jpg",
     "uses": [
       "Salads",
       "Sautés",
@@ -39,8 +48,17 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "7 days",
     "usage_note": "Ready to eat, no washing",
-    "show_nutrition": false,
-    "nutrition": {},
-    "group": "guclu-yesillikler"
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 35,
+      "fat": 1.49,
+      "carb": 4.42,
+      "sugar": 0.99,
+      "fiber": 4.1,
+      "protein": 2.92,
+      "salt": 0.1325
+    },
+    "group": "guclu-yesillikler",
+    "second_image": "/img/griin-kale-yesil.jpg"
   }
 }

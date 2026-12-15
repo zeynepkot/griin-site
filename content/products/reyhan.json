@@ -7,7 +7,7 @@
     "short": "Fesleğenin daha keskin aromalı, ince yapraklı çeşidi.",
     "description": "Fesleğen ailesinden, daha küçük ve ince yapraklarıyla ayrılan, keskin ve ferahlatıcı aromaya sahip bir ot. Türk mutfağında salata ve mezelerin yanında sıkça sofraya gelir.",
     "seo_description": "Griin reyhan: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze reyhan. 100 g paket.",
-    "image": "/img/product-reyhan.svg",
+    "image": "/img/griin-reyhan.jpg",
     "uses": [
       "Mezeler",
       "Salata",
@@ -18,8 +18,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "5 gün",
     "usage_note": "Yıkamadan tüketilir · Serin yerde saklayın",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 23,
+      "fat": 0.64,
+      "carb": 2.65,
+      "sugar": 0.3,
+      "fiber": 1.6,
+      "protein": 3.15,
+      "salt": 0.01
+    },
     "group": "otlar"
   },
   "en": {
@@ -30,7 +38,7 @@
     "short": "A more pungent, narrow-leaved basil variety.",
     "description": "A basil-family herb with smaller, slender leaves and a sharp, refreshing aroma. A familiar companion to salads and meze in Turkish cuisine.",
     "seo_description": "Griin reyhan basil: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
-    "image": "/img/product-reyhan.svg",
+    "image": "/img/griin-reyhan.jpg",
     "uses": [
       "Meze",
       "Salads",
@@ -41,8 +49,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "5 days",
     "usage_note": "Ready to eat, no washing · Keep cool",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 23,
+      "fat": 0.64,
+      "carb": 2.65,
+      "sugar": 0.3,
+      "fiber": 1.6,
+      "protein": 3.15,
+      "salt": 0.01
+    },
     "group": "otlar"
   }
 }

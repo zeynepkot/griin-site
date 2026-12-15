@@ -17,8 +17,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "5 gün",
     "usage_note": "Yıkamadan tüketilir · Kullanmadan önce ince doğrayın",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 30,
+      "fat": 0.73,
+      "carb": 4.35,
+      "sugar": 1.85,
+      "fiber": 2.5,
+      "protein": 3.27,
+      "salt": 0.0075
+    },
     "group": "otlar"
   },
   "en": {
@@ -39,8 +47,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "5 days",
     "usage_note": "Ready to eat, no washing · Chop finely before use",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 30,
+      "fat": 0.73,
+      "carb": 4.35,
+      "sugar": 1.85,
+      "fiber": 2.5,
+      "protein": 3.27,
+      "salt": 0.0075
+    },
     "group": "otlar"
   }
 }

@@ -7,7 +7,7 @@
     "short": "Kıvırcık, dantel gibi yapraklara sahip hafif acımsı yeşillik.",
     "description": "İnce, kıvırcık yapraklarıyla salatalara doku ve hafif bir acılık katan endivyen çeşidi. Diğer yeşilliklerle karıştırıldığında lezzet dengesini güzelleştirir.",
     "seo_description": "Griin yeşil endivyen: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze yeşil endivyen. 100 g paket.",
-    "image": "/img/product-yesil-endivyen.svg",
+    "image": "/img/griin-yesil-endivyen.jpg",
     "uses": [
       "Salata",
       "Garnitür"
@@ -16,8 +16,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 gün",
     "usage_note": "Yıkamadan tüketilir",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 17,
+      "fat": 0.2,
+      "carb": 3.35,
+      "sugar": 0.25,
+      "fiber": 3.1,
+      "protein": 1.25,
+      "salt": 0.055
+    },
     "group": "marullar"
   },
   "en": {
@@ -28,7 +36,7 @@
     "short": "Frilly, lace-edged leaves with a pleasantly bitter note.",
     "description": "Finely curled, frilly leaves that bring texture and a gentle bitterness to salads. Pairs well mixed with milder greens.",
     "seo_description": "Griin green frisee endive: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
-    "image": "/img/product-yesil-endivyen.svg",
+    "image": "/img/griin-yesil-endivyen.jpg",
     "uses": [
       "Salads",
       "Garnish"
@@ -37,8 +45,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 days",
     "usage_note": "Ready to eat, no washing",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 17,
+      "fat": 0.2,
+      "carb": 3.35,
+      "sugar": 0.25,
+      "fiber": 3.1,
+      "protein": 1.25,
+      "salt": 0.055
+    },
     "group": "marullar"
   }
 }

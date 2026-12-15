@@ -17,8 +17,15 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 gün",
     "usage_note": "Yıkamadan tüketilir",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 14,
+      "fat": 0.3,
+      "carb": 2.9,
+      "fiber": 1.8,
+      "protein": 1.1,
+      "salt": 0.1
+    },
     "group": "asya-yesillikleri"
   },
   "en": {
@@ -39,8 +46,15 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 days",
     "usage_note": "Ready to eat, no washing",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 14,
+      "fat": 0.3,
+      "carb": 2.9,
+      "fiber": 1.8,
+      "protein": 1.1,
+      "salt": 0.1
+    },
     "group": "asya-yesillikleri"
   }
 }

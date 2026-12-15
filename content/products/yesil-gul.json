@@ -7,7 +7,7 @@
     "short": "Gül yapraklı, yumuşak dokulu yeşil marul çeşidi.",
     "description": "Dalgalı, gül yaprağını andıran şekliyle tanınan yeşil marul çeşidi. Hafif, tatlımsı lezzeti ve yumuşak dokusuyla salatalarda ve sandviçlerde sıkça tercih edilir.",
     "seo_description": "Griin yeşil gül: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze yeşil gül. 100 g paket.",
-    "image": "/img/product-yesil-gul.svg",
+    "image": "/img/griin-yesil-gul.jpg",
     "uses": [
       "Salata",
       "Sandviç",
@@ -17,8 +17,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 gün",
     "usage_note": "Yıkamadan tüketilir",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 15,
+      "fat": 0.15,
+      "carb": 2.87,
+      "sugar": 0.78,
+      "fiber": 1.3,
+      "protein": 1.36,
+      "salt": 0.07
+    },
     "group": "marullar"
   },
   "en": {
@@ -29,7 +37,7 @@
     "short": "Soft-textured green lettuce with rounded, rose-like leaves.",
     "description": "A green lettuce known for its wavy, rose-like leaves. Its mild, slightly sweet flavor and tender texture make it a favorite for salads and sandwiches.",
     "seo_description": "Griin green rosette lettuce: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
-    "image": "/img/product-yesil-gul.svg",
+    "image": "/img/griin-yesil-gul.jpg",
     "uses": [
       "Salads",
       "Sandwiches",
@@ -39,8 +47,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 days",
     "usage_note": "Ready to eat, no washing",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 15,
+      "fat": 0.15,
+      "carb": 2.87,
+      "sugar": 0.78,
+      "fiber": 1.3,
+      "protein": 1.36,
+      "salt": 0.07
+    },
     "group": "marullar"
   }
 }

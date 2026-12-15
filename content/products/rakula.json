@@ -7,7 +7,7 @@
     "short": "Keskin, hardalımsı tada sahip dilimli yapraklı yeşillik.",
     "description": "Keskin ve biraz acımsı, hardalı andıran tadıyla bilinen roka; salatalara, pizzalara ve makarnalara karakter katar.",
     "seo_description": "Griin rakula: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze rakula. 100 g paket.",
-    "image": "/img/product-rakula.svg",
+    "image": "/img/griin-rakula.jpg",
     "uses": [
       "Salata",
       "Pizza",
@@ -17,8 +17,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 gün",
     "usage_note": "Yıkamadan tüketilir",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 25,
+      "fat": 0.66,
+      "carb": 3.65,
+      "sugar": 2.05,
+      "fiber": 1.6,
+      "protein": 2.58,
+      "salt": 0.0675
+    },
     "group": "guclu-yesillikler"
   },
   "en": {
@@ -29,7 +37,7 @@
     "short": "Peppery, mustard-like leafy green with lobed leaves.",
     "description": "Known for its peppery, slightly bitter, mustard-like bite, arugula adds character to salads, pizzas and pastas.",
     "seo_description": "Griin arugula: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
-    "image": "/img/product-rakula.svg",
+    "image": "/img/griin-rakula.jpg",
     "uses": [
       "Salads",
       "Pizza",
@@ -39,8 +47,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 days",
     "usage_note": "Ready to eat, no washing",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 25,
+      "fat": 0.66,
+      "carb": 3.65,
+      "sugar": 2.05,
+      "fiber": 1.6,
+      "protein": 2.58,
+      "salt": 0.0675
+    },
     "group": "guclu-yesillikler"
   }
 }

@@ -7,7 +7,7 @@
     "short": "Kıvırcık, mor-kırmızı uçlu İtalyan marul çeşidi.",
     "description": "Sık kıvrımlı yapraklarının uçlarındaki koyu kırmızı-mor renkle tanınan İtalyan kökenli marul çeşidi. Hafif fındıksı lezzeti vardır.",
     "seo_description": "Griin lolo rosso: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze lolo rosso. 100 g paket.",
-    "image": "/img/product-lolo-rosso.svg",
+    "image": "/img/griin-lolo-rosso.jpg",
     "uses": [
       "Salata",
       "Tabak süslemesi"
@@ -16,8 +16,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 gün",
     "usage_note": "Yıkamadan tüketilir",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 13,
+      "fat": 0.22,
+      "carb": 2.26,
+      "sugar": 0.48,
+      "fiber": 0.9,
+      "protein": 1.33,
+      "salt": 0.0625
+    },
     "group": "marullar"
   },
   "en": {
@@ -28,7 +36,7 @@
     "short": "Curly Italian lettuce with deep red-purple tips.",
     "description": "An Italian lettuce variety recognized by its tightly curled leaves with deep red-purple tips. Carries a subtle, nutty flavor.",
     "seo_description": "Griin lollo rosso: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
-    "image": "/img/product-lolo-rosso.svg",
+    "image": "/img/griin-lolo-rosso.jpg",
     "uses": [
       "Salads",
       "Plate garnish"
@@ -37,8 +45,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 days",
     "usage_note": "Ready to eat, no washing",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 13,
+      "fat": 0.22,
+      "carb": 2.26,
+      "sugar": 0.48,
+      "fiber": 0.9,
+      "protein": 1.33,
+      "salt": 0.0625
+    },
     "group": "marullar"
   }
 }

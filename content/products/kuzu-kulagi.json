@@ -7,7 +7,7 @@
     "short": "Mayhoş, limonsu tatlı sivri yapraklı yeşillik.",
     "description": "Ekşimsi, limonu andıran tadıyla tanınan kuzu kulağı; çorbalarda, soslarda ve salatalarda az miktarda kullanılarak ferahlatıcı bir keskinlik katar.",
     "seo_description": "Griin kuzu kulağı: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze kuzu kulağı. 100 g paket.",
-    "image": "/img/product-kuzu-kulagi.svg",
+    "image": "/img/griin-kuzu-kulagi.jpg",
     "uses": [
       "Çorba",
       "Sos",
@@ -18,8 +18,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "5 gün",
     "usage_note": "Yıkamadan tüketilir",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 23.4,
+      "fat": 0.65,
+      "carb": 1.6,
+      "sugar": 1.54,
+      "fiber": 1.8,
+      "protein": 1.89,
+      "salt": 0.0094
+    },
     "group": "otlar"
   },
   "en": {
@@ -30,7 +38,7 @@
     "short": "Lemony, tangy leafy green with pointed leaves.",
     "description": "Recognized for its tart, lemony flavor, sorrel adds a refreshing sharpness to soups, sauces and salads when used in small amounts.",
     "seo_description": "Griin sorrel: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
-    "image": "/img/product-kuzu-kulagi.svg",
+    "image": "/img/griin-kuzu-kulagi.jpg",
     "uses": [
       "Soups",
       "Sauces",
@@ -41,8 +49,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "5 days",
     "usage_note": "Ready to eat, no washing",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 23.4,
+      "fat": 0.65,
+      "carb": 1.6,
+      "sugar": 1.54,
+      "fiber": 1.8,
+      "protein": 1.89,
+      "salt": 0.0094
+    },
     "group": "otlar"
   }
 }

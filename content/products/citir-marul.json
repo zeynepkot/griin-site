@@ -7,7 +7,7 @@
     "short": "Sıkı başlı, yüksek su oranlı ve çıtır dokulu marul.",
     "description": "Sıkı, gevrek yapraklarıyla özellikle burger ve sandviçlerde aranan marul çeşidi. Hafif tatlı ve ferahlatıcı bir lezzeti vardır.",
     "seo_description": "Griin çıtır marul: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze çıtır marul. 100 g paket.",
-    "image": "/img/product-citir-marul.svg",
+    "image": "/img/griin-citir-marul.jpg",
     "uses": [
       "Sandviç",
       "Burger",
@@ -17,8 +17,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "7 gün",
     "usage_note": "Yıkamadan tüketilir",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 14,
+      "fat": 0.14,
+      "carb": 2.97,
+      "sugar": 1.97,
+      "fiber": 1.2,
+      "protein": 0.9,
+      "salt": 0.025
+    },
     "group": "marullar"
   },
   "en": {
@@ -29,7 +37,7 @@
     "short": "Tightly headed, crisp and juicy lettuce.",
     "description": "A crisp, tightly layered lettuce favored in burgers and sandwiches for its crunch. Mildly sweet and refreshing.",
     "seo_description": "Griin crisphead lettuce: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
-    "image": "/img/product-citir-marul.svg",
+    "image": "/img/griin-citir-marul.jpg",
     "uses": [
       "Sandwiches",
       "Burgers",
@@ -39,8 +47,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "7 days",
     "usage_note": "Ready to eat, no washing",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 14,
+      "fat": 0.14,
+      "carb": 2.97,
+      "sugar": 1.97,
+      "fiber": 1.2,
+      "protein": 0.9,
+      "salt": 0.025
+    },
     "group": "marullar"
   }
 }

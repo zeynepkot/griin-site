@@ -16,8 +16,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 gün",
     "usage_note": "Yıkamadan tüketilir",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 17,
+      "fat": 0.2,
+      "carb": 3.35,
+      "sugar": 0.25,
+      "fiber": 3.1,
+      "protein": 1.25,
+      "salt": 0.055
+    },
     "group": "marullar"
   },
   "en": {
@@ -37,8 +45,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 days",
     "usage_note": "Ready to eat, no washing",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 17,
+      "fat": 0.2,
+      "carb": 3.35,
+      "sugar": 0.25,
+      "fiber": 3.1,
+      "protein": 1.25,
+      "salt": 0.055
+    },
     "group": "marullar"
   }
 }

@@ -7,7 +7,7 @@
     "short": "İstanbul kökenli, uzun ve ince yapraklı geleneksel marul çeşidi.",
     "description": "Adını İstanbul'un Yedikule semtinden alan, uzun ve dar yapraklarıyla bilinen yerli bir marul çeşidi. Gevrek dokusu ve hafif tatlı lezzetiyle sevilir.",
     "seo_description": "Griin mini yedikule: topraksız serada pestisitsiz yetişen, yıkamadan tüketilen taze mini yedikule. 100 g paket.",
-    "image": "/img/product-mini-yedikule.svg",
+    "image": "/img/griin-mini-yedikule.jpg",
     "uses": [
       "Salata",
       "Zeytinyağlı yemekler"
@@ -16,8 +16,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 gün",
     "usage_note": "Yıkamadan tüketilir",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 17,
+      "fat": 0.3,
+      "carb": 3.29,
+      "sugar": 1.19,
+      "fiber": 2.1,
+      "protein": 1.23,
+      "salt": 0.02
+    },
     "group": "marullar"
   },
   "en": {
@@ -28,7 +36,7 @@
     "short": "A traditional Istanbul-origin lettuce with long, slender leaves.",
     "description": "Named after Istanbul's Yedikule district, this heirloom lettuce is known for its long, narrow leaves. Loved for its crisp texture and mild, sweet taste.",
     "seo_description": "Griin mini yedikule lettuce: grown soil-free without pesticides. Ready to eat without washing. 100 g pack.",
-    "image": "/img/product-mini-yedikule.svg",
+    "image": "/img/griin-mini-yedikule.jpg",
     "uses": [
       "Salads",
       "Olive-oil dishes"
@@ -37,8 +45,16 @@
     "storage": "+2 / +6 °C",
     "shelf_life": "6 days",
     "usage_note": "Ready to eat, no washing",
-    "show_nutrition": false,
-    "nutrition": {},
+    "show_nutrition": true,
+    "nutrition": {
+      "kcal": 17,
+      "fat": 0.3,
+      "carb": 3.29,
+      "sugar": 1.19,
+      "fiber": 2.1,
+      "protein": 1.23,
+      "salt": 0.02
+    },
     "group": "marullar"
   }
 }
