@@ -218,10 +218,6 @@ class Site:
         cur_en = ' aria-current="page"' if lang == "en" else ""
         foot_lang = (f'<a href="{paths["tr"]}" hreflang="tr" lang="tr"{cur_tr}>TR</a>'
                      f'<a href="{paths["en"]}" hreflang="en" lang="en"{cur_en}>EN</a>')
-        catalog = {p[lang]["url_slug"]: {"name": p[lang]["name"], "url": self.product_url(p, lang),
-                                          "image": p[lang].get("image")} for p in self.products}
-        catalog_json = json.dumps(catalog, ensure_ascii=False).replace("</", "<\\/")
-        wa_base = self.whatsapp_link(lang)
         contact = [f'<a href="mailto:{e(st["email"])}">{e(st["email"])}</a>'] if st.get("email") else []
         if st.get("phone"):
             contact.append(f'<a href="tel:{e(re.sub(r"[^0-9+]", "", st["phone"]))}">{e(st["phone"])}</a>')
@@ -260,6 +256,14 @@ class Site:
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="/css/site.css">
+<style>
+.hero-img img[src="/img/griin-akdeniz.png"] {{height:auto;object-fit:contain;border-radius:0;background:transparent;mix-blend-mode:multiply}}
+.card-media img[src^="/img/griin-"] {{object-fit:contain;background:white}}
+.pd img {{height:auto}}
+.kale-pair {{display:grid;gap:16px;align-self:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}}
+.kale-pair figure {{margin:0;text-align:center}}
+.label small {{display:block;margin-top:12px;line-height:1.5}}
+</style>
 {ld}</head>
 <body>
 <a class="skip" href="#main">{e(ui['skip'])}</a>
@@ -268,10 +272,6 @@ class Site:
     <a class="logo" href="{ROUTES['home'][lang]}" aria-label="{e(st['brand'])}">{self.logo(lang)}</a>
     <div class="nav-tools">
       <nav class="links" id="links" aria-label="{e(ui['menu'])}">{nav}</nav>
-      <button class="cart-btn" type="button" data-cart-open aria-label="{e(ui['cart_aria'])}">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18l-1.5 11a2 2 0 0 1-2 1.8H6.5a2 2 0 0 1-2-1.8L3 6Z"/><path d="M8 6V5a4 4 0 0 1 8 0v1"/></svg>
-        <span class="cart-count" data-cart-count hidden>0</span>
-      </button>
       <button class="theme-btn" type="button" data-theme-toggle aria-label="{e(ui['theme_toggle'])}">
         <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M2 12h2M20 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
         <svg class="ic-moon" viewBox="0 0 24 24" fill="currentColor"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
@@ -293,17 +293,6 @@ class Site:
     <p class="copy">© {date.today().year} {e(st['company'])}</p>
   </div>
 </footer>
-<div class="cart-drawer" data-cart-drawer hidden>
-  <div class="cart-backdrop" data-cart-close></div>
-  <div class="cart-drawer-inner">
-    <div class="cart-head"><h2>{e(ui['cart_title'])}</h2><button type="button" data-cart-close aria-label="{e(ui['close'])}">×</button></div>
-    <p class="muted" style="margin-top:-10px">{e(ui['cart_note'])}</p>
-    <div class="cart-items" data-cart-items></div>
-    <p class="cart-empty" data-cart-empty>{e(ui['cart_empty'])}</p>
-    <div class="cart-footer"><a class="btn primary" data-cart-whatsapp data-wa-base="{e(wa_base)}" href="#" target="_blank" rel="noopener" aria-disabled="true">{e(ui['cart_whatsapp'])} →</a></div>
-  </div>
-</div>
-<script type="application/json" id="griin-catalog">{catalog_json}</script>
 <div class="cookie-banner" data-cookie-banner hidden>
   <p>{e(ui['cookie_text'])} <a href="{ROUTES['privacy'][lang]}">{e(ui['nav_privacy'])}</a></p>
   <button type="button" class="btn primary" data-cookie-accept>{e(ui['cookie_accept'])}</button>
@@ -338,7 +327,6 @@ class Site:
     <a class="card-link" href="{url}"><span class="latin">{e(d.get('latin'))}</span><h3>{e(d.get('name'))}</h3></a>
     <p class="muted">{e(d.get('short'))}</p><div class="chips">{chips}</div>
     <div class="meta"><span>{e(d.get('weight'))} {e(ui['pack'])}</span><a class="details-link" href="{url}">{e(ui['details'])} →</a></div>
-    <div class="cart-ctrl" data-cart-ctrl data-add-label="{e(ui['cart_add'])}"></div>
   </div>
 </div>"""
 
@@ -477,14 +465,27 @@ class Site:
                         ("carb", f"{num(n.get('carb'), lang)} g", False), ("sugar", f"{num(n.get('sugar'), lang)} g", True),
                         ("fiber", f"{num(n.get('fiber'), lang)} g", False), ("protein", f"{num(n.get('protein'), lang)} g", False),
                         ("salt", f"{num(n.get('salt'), lang)} g", False)]
+                source = {"kuzu-kulagi": "ANSES Ciqual", "mibuna": "MEXT", "mizuna": "MEXT", "tatsoi": "MEXT"}.get(p["_id"], "USDA FoodData Central")
+                heading = "100 g için referans değerler" if lang == "tr" else "Reference values per 100 g"
+                note = ("Çiğ ürün için ortalama değerlerdir. Çeşide ve yetiştirme koşullarına göre değişebilir."
+                        if lang == "tr" else "Average values for raw produce. Values may vary by variety and growing conditions.")
+                if source != "ANSES Ciqual":
+                    note += " Karbonhidrat miktarına lif dahildir." if lang == "tr" else "Carbohydrate includes fibre."
                 label = (f'<div class="label"><div class="ttl">{e(ui["nutrition_title"])}</div>'
-                         f'<div class="row"><span>{e(ui["per_100g"])}</span><span></span></div>'
+                         f'<div class="row">{heading}</div>'
                          + "".join(f'<div class="row{" sub" if sub else ""}"><span>{e(ui[k])}</span><span>{e(v)}</span></div>'
-                                   for k, v, sub in rows) + "</div>")
+                                   for k, v, sub in rows if k != "sugar" or n.get("sugar") is not None)
+                         + f'<small>{note} · {source}</small></div>')
+            photo = self.img(d.get('image'), d.get('name'), lazy=False, w=900, h=900)
+            if d.get("second_image"):
+                names = ("Kırmızı Kale", "Yeşil Kale") if lang == "tr" else ("Red Kale", "Green Kale")
+                photo = '<div class="kale-pair">' + "".join(
+                    f'<figure>{self.img(src, name, lazy=False, w=900, h=900)}<figcaption>{name}</figcaption></figure>'
+                    for src, name in zip((d["image"], d["second_image"]), names)) + '</div>'
             others = "".join(self.product_card(o, lang) for o in self.products if o is not p)
             others_html = f'<section><div class="sec-head"><h2>{e(ui["all_products"])}</h2></div><div class="products">{others}</div></section>' if others else ""
             body = f"""<div class="pd">
-  {self.img(d.get('image'), d.get('name'), lazy=False, w=900, h=900)}
+  {photo}
   <div class="info">
     <p class="crumbs"><a href="{ROUTES['products'][lang]}">{e(ui['nav_products'])}</a> / {e(d.get('name'))}</p>
     <div style="display:grid;gap:8px"><p class="latin">{e(d.get('latin'))}</p><h1>{e(d.get('name'))}</h1></div>
@@ -492,7 +493,6 @@ class Site:
     <div class="chips">{chips}</div>
     <div class="facts">{facts}</div>
     {label}
-    <div class="cart-ctrl" data-cart-ctrl data-product="{e(d.get('url_slug'))}" data-add-label="{e(ui['cart_add'])}" style="max-width:240px"></div>
     <div class="cta" style="margin:0"><a class="btn primary" href="{ROUTES['buy'][lang]}">{e(ui['where_to_buy'])} →</a>
     <a class="btn ghost" href="{ROUTES['business'][lang]}">{e(ui['for_business'])}</a></div>
   </div>
