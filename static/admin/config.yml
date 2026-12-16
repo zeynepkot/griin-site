@@ -41,6 +41,16 @@ collections:
     fields:
       - {label: "Sıra (küçük olan önce görünür)", name: order, widget: number, value_type: int, default: 10, i18n: duplicate}
       - {label: "Ürün adı", name: name, widget: string, i18n: true}
+      - label: "Ürün grubu"
+        name: group
+        widget: select
+        i18n: duplicate
+        options:
+          - {label: "Paketli Yeşillikler", value: paketli-yesillikler}
+          - {label: "Marullar", value: marullar}
+          - {label: "Asya Yeşillikleri", value: asya-yesillikleri}
+          - {label: "Otlar", value: otlar}
+          - {label: "Güçlü Yeşillikler", value: guclu-yesillikler}
       - {label: "Adres (URL) kısmı", name: url_slug, widget: string, hint: "Küçük harf, Türkçe karakter ve boşluk olmadan. Örn: roka", i18n: true}
       - {label: "Latince ad", name: latin, widget: string, required: false, i18n: duplicate}
       - {label: "Kısa açıklama (kartta görünür)", name: short, widget: string, i18n: true}
@@ -53,13 +63,14 @@ collections:
         widget: list
         field: {label: "Kullanım", name: use, widget: string}
         i18n: true
-      - {label: "Gramaj", name: weight, widget: string, i18n: true}
-      - {label: "Saklama koşulu", name: storage, widget: string, i18n: true}
-      - {label: "Raf ömrü", name: shelf_life, widget: string, i18n: true}
+      - {label: "Gramaj veya adet", name: weight, widget: string, required: false, i18n: true}
+      - {label: "Saklama koşulu", name: storage, widget: string, required: false, i18n: true}
+      - {label: "Raf ömrü", name: shelf_life, widget: string, required: false, i18n: true}
       - {label: "Kullanım notu", name: usage_note, widget: string, required: false, i18n: true}
       - {label: "Besin değerleri tablosunu göster", name: show_nutrition, widget: boolean, default: false, hint: "Yalnızca laboratuvar analizi kesinleşince aç.", i18n: duplicate}
       - label: "Besin değerleri (100 g için)"
         name: nutrition
+        required: false
         widget: object
         i18n: true
         fields:
