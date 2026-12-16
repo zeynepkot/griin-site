@@ -17,6 +17,7 @@
 }
 .logo img{transition:filter .2s}
 [data-theme="dark"] .logo img{filter:saturate(1.35) brightness(1.2) hue-rotate(-8deg)}
+[data-theme="dark"] .hero-img img[src="/img/griin-akdeniz.png"]{mix-blend-mode:normal;background:var(--leaf-soft)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
