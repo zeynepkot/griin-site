@@ -606,7 +606,18 @@ class Site:
         req = f' <small>({e(ui["required"])})</small>'
         direct = f'<p><a href="mailto:{e(st["email"])}">{e(st["email"])}</a></p>' if st.get("email") else ""
         body = f"""<div class="form-wrap" style="padding-top:56px">
-  <div class="sec-head" style="margin:0"><p class="eyebrow">{e(pg.get('eyebrow'))}</p><h1 style="font-size:clamp(36px,5.5vw,64px)">{e(pg.get('title'))}</h1><p>{e(pg.get('text'))}</p>{direct}</div>
+  <div class="sec-head" style="margin:0;min-width:0"><p class="eyebrow">{e(pg.get('eyebrow'))}</p><h1 style="font-size:clamp(36px,5.5vw,64px)">{e(pg.get('title'))}</h1><p>{e(pg.get('text'))}</p>{direct}
+    <div style="margin-top:12px;display:grid;gap:12px;min-width:0">
+      <iframe title="Griin Topraksız Tarım — {'Konum' if lang == 'tr' else 'Location'}"
+        src="https://www.google.com/maps?q=37.0225602,30.7230017&amp;hl={lang}&amp;z=16&amp;output=embed"
+        width="100%" height="240" style="border:0;border-radius:var(--r);display:block"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px">
+        <strong>Griin Topraksız Tarım</strong>
+        <a class="details-link" href="https://maps.app.goo.gl/kC5SDh2zemPMakm99" target="_blank" rel="noopener noreferrer">{'Haritada aç' if lang == 'tr' else 'Open in Maps'} ↗</a>
+      </div>
+    </div>
+  </div>
   <form class="f" name="iletisim" method="POST" action="{ROUTES['thanks'][lang]}" data-netlify="true" netlify-honeypot="bot-field">
     <input type="hidden" name="form-name" value="iletisim"><input type="hidden" name="dil" value="{lang}">
     <p class="hp"><label>Bot <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
