@@ -36,6 +36,7 @@ FONTS = ("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght
          "12..96,600;12..96,800&family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap")
 
 PRODUCT_GROUPS = [
+    ("paketli-yesillikler", "Paketli Yeşillikler", "Packaged Greens"),
     ("marullar", "Marullar", "Lettuces"),
     ("asya-yesillikleri", "Asya Yeşillikleri", "Asian Greens"),
     ("otlar", "Otlar", "Herbs"),
@@ -259,6 +260,8 @@ class Site:
 <style>
 .hero-img img[src="/img/griin-akdeniz.png"] {{height:auto;object-fit:contain;border-radius:0;background:transparent;mix-blend-mode:multiply}}
 .card-media img[src^="/img/griin-"] {{object-fit:contain;background:white}}
+.card-media img[src^="/img/griin-paketli-"] {{aspect-ratio:1;padding:12px;box-sizing:border-box}}
+#paketli-yesillikler {{scroll-margin-top:96px}}
 .pd img {{height:auto}}
 .kale-pair {{display:grid;gap:16px;align-self:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}}
 .kale-pair figure {{margin:0;text-align:center}}
@@ -318,15 +321,20 @@ class Site:
     # ---------- components ----------
     def product_card(self, p, lang):
         d, ui = p[lang], self.s(lang)["ui"]
+        packed = d.get("group") == "paketli-yesillikler"
+        category = ("Paketli Yeşillikler" if lang == "tr" else "Packaged Greens") if packed else d.get("latin")
+        size = d.get("weight", "")
+        if size.endswith(" g"):
+            size += " " + ui["pack"]
         chips = "".join(f'<span class="chip">{e(c)}</span>' for c in d.get("uses", []))
         slug = e(d.get("url_slug") or p.get("_id") or "")
         url = self.product_url(p, lang)
         return f"""<div class="card" data-product="{slug}">
   <a class="card-media" href="{url}">{self.img(d.get('image'), d.get('name'), w=800, h=600)}</a>
   <div class="body">
-    <a class="card-link" href="{url}"><span class="latin">{e(d.get('latin'))}</span><h3>{e(d.get('name'))}</h3></a>
+    <a class="card-link" href="{url}"><span class="latin">{e(category)}</span><h3>{e(d.get('name'))}</h3></a>
     <p class="muted">{e(d.get('short'))}</p><div class="chips">{chips}</div>
-    <div class="meta"><span>{e(d.get('weight'))} {e(ui['pack'])}</span><a class="details-link" href="{url}">{e(ui['details'])} →</a></div>
+    <div class="meta"><span>{e(size)}</span><a class="details-link" href="{url}">{e(ui['details'])} →</a></div>
   </div>
 </div>"""
 
@@ -451,7 +459,9 @@ class Site:
     def render_product(self, p):
         def render(lang, paths):
             d, st, ui = p[lang], self.s(lang), self.s(lang)["ui"]
-            facts_src = [(("Gramaj" if lang == "tr" else "Pack size"), d.get("weight")),
+            packed = d.get("group") == "paketli-yesillikler"
+            category = ("Paketli Yeşillikler" if lang == "tr" else "Packaged Greens") if packed else d.get("latin")
+            facts_src = [(("Paket miktarı" if lang == "tr" else "Pack size"), d.get("weight")),
                          (("Saklama" if lang == "tr" else "Storage"), d.get("storage")),
                          (("Raf ömrü" if lang == "tr" else "Shelf life"), d.get("shelf_life"))]
             facts = "".join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in facts_src if v)
@@ -488,10 +498,10 @@ class Site:
   {photo}
   <div class="info">
     <p class="crumbs"><a href="{ROUTES['products'][lang]}">{e(ui['nav_products'])}</a> / {e(d.get('name'))}</p>
-    <div style="display:grid;gap:8px"><p class="latin">{e(d.get('latin'))}</p><h1>{e(d.get('name'))}</h1></div>
+    <div style="display:grid;gap:8px"><p class="latin">{e(category)}</p><h1>{e(d.get('name'))}</h1></div>
     <p class="lede" style="margin:0;max-width:none">{e(d.get('description'))}</p>
     <div class="chips">{chips}</div>
-    <div class="facts">{facts}</div>
+    {('<div class="facts">' + facts + '</div>') if facts else ''}
     {label}
     <div class="cta" style="margin:0"><a class="btn primary" href="{ROUTES['buy'][lang]}">{e(ui['where_to_buy'])} →</a>
     <a class="btn ghost" href="{ROUTES['business'][lang]}">{e(ui['for_business'])}</a></div>
@@ -545,8 +555,11 @@ class Site:
         benefits = "".join(f'<div class="step"><h3>{e(b.get("title"))}</h3><p>{e(b.get("text"))}</p></div>' for b in pg.get("benefits", []))
         segments = "".join(f"<span>{e(s)}</span>" for s in pg.get("segments", []))
         opts = lambda items: f'<option value="">{e(lb.get("select"))}</option>' + "".join(f'<option>{e(i)}</option>' for i in items)
+        def choice(d):
+            prefix = ("Paketli · " if lang == "tr" else "Packaged · ") if d.get("group") == "paketli-yesillikler" else ""
+            return e(prefix + d["name"])
         prod_checks = "".join(
-            f'<label class="check"><input type="checkbox" name="urunler" value="{e(p[lang]["name"])}"><span>{e(p[lang]["name"])}</span></label>'
+            f'<label class="check"><input type="checkbox" name="urunler" value="{choice(p[lang])}"><span>{choice(p[lang])}</span></label>'
             for p in self.products)
         body = f"""<div class="page-head"><p class="eyebrow">{e(pg.get('eyebrow'))}</p><h1>{e(pg.get('title'))}</h1><p>{e(pg.get('text'))}</p>
 <div class="segments">{segments}</div></div>
