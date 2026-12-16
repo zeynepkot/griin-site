@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 35,
+    "url_slug": "kivircik-marul",
+    "name": "Kıvırcık Marul Başı",
+    "latin": "Lactuca sativa",
+    "short": "Dalgalı kenarlı, açık yeşil ve gevrek marul.",
+    "description": "Dalgalı kenarlı, açık yeşil ve gevrek marul. Yaprakları iri parçalar halinde mevsim salatasına ekleyin.",
+    "seo_description": "Griin Kıvırcık Marul Başı. Dalgalı kenarlı, açık yeşil ve gevrek marul.",
+    "image": "/img/griin-kivircik-marul.jpg",
+    "uses": [
+      "Salata",
+      "Garnitür"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "marullar"
+  },
+  "en": {
+    "order": 35,
+    "url_slug": "curly-lettuce",
+    "name": "Curly Lettuce",
+    "latin": "Lactuca sativa",
+    "short": "Crisp pale green lettuce with ruffled edges.",
+    "description": "Crisp pale green lettuce with ruffled edges. Tear the leaves into a seasonal salad.",
+    "seo_description": "Griin Curly Lettuce. Crisp pale green lettuce with ruffled edges.",
+    "image": "/img/griin-kivircik-marul.jpg",
+    "uses": [
+      "Salad",
+      "Sides"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "marullar"
+  }
+}

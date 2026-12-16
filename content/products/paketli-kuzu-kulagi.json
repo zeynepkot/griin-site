@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 31,
+    "url_slug": "paketli-kuzu-kulagi",
+    "name": "Kuzu Kulağı",
+    "latin": "",
+    "short": "Limonu andıran ekşiliğiyle taze kuzu kulağı.",
+    "description": "Limonu andıran ekşiliğiyle taze kuzu kulağı. İnce kıyıp süzme yoğurda karıştırın veya balığın yanında sunun.",
+    "seo_description": "Griin Kuzu Kulağı. Limonu andıran ekşiliğiyle taze kuzu kulağı.",
+    "image": "/img/griin-paketli-kuzu-kulagi.webp",
+    "uses": [
+      "Meze",
+      "Salata"
+    ],
+    "weight": "100 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Tüketmeden önce yıkayınız.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  },
+  "en": {
+    "order": 31,
+    "url_slug": "packed-sorrel",
+    "name": "Sorrel",
+    "latin": "",
+    "short": "Fresh sorrel with a lemony tang.",
+    "description": "Fresh sorrel with a lemony tang. Chop finely and stir into strained yogurt or serve with fish.",
+    "seo_description": "Griin Sorrel. Fresh sorrel with a lemony tang.",
+    "image": "/img/griin-paketli-kuzu-kulagi.webp",
+    "uses": [
+      "Starters",
+      "Salad"
+    ],
+    "weight": "100 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Wash before eating.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  }
+}

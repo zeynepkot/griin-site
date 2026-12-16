@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 21,
+    "url_slug": "paketli-maskolin-salata",
+    "name": "Maskolin Salata",
+    "latin": "",
+    "short": "Farklı dokularda, hafif acımsı genç yapraklar.",
+    "description": "Farklı dokularda, hafif acımsı genç yapraklar. Armut dilimleri, ceviz ve hafif bir sirke sosuyla deneyin.",
+    "seo_description": "Griin Maskolin Salata. Farklı dokularda, hafif acımsı genç yapraklar.",
+    "image": "/img/griin-paketli-maskolin-salata.webp",
+    "uses": [
+      "Salata",
+      "Meze"
+    ],
+    "weight": "150 g / 500 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Tüketmeden önce yıkayınız.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  },
+  "en": {
+    "order": 21,
+    "url_slug": "packed-mesclun",
+    "name": "Mesclun Salad",
+    "latin": "",
+    "short": "Tender young leaves with a peppery finish.",
+    "description": "Tender young leaves with a peppery finish. Pair with sliced pear, walnuts and a light vinaigrette.",
+    "seo_description": "Griin Mesclun Salad. Tender young leaves with a peppery finish.",
+    "image": "/img/griin-paketli-maskolin-salata.webp",
+    "uses": [
+      "Salad",
+      "Starters"
+    ],
+    "weight": "150 g / 500 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Wash before eating.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  }
+}

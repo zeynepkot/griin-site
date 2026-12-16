@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 46,
+    "url_slug": "bebek-ispanak",
+    "name": "Bebek Ispanak",
+    "latin": "Spinacia oleracea",
+    "short": "Küçük, yumuşak ve hafif lezzetli ıspanak yaprakları.",
+    "description": "Küçük, yumuşak ve hafif lezzetli ıspanak yaprakları. Omletin içine ekleyin veya tavada birkaç dakika çevirin.",
+    "seo_description": "Griin Bebek Ispanak. Küçük, yumuşak ve hafif lezzetli ıspanak yaprakları.",
+    "image": "/img/griin-bebek-ispanak.jpg",
+    "uses": [
+      "Omlet",
+      "Salata"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "guclu-yesillikler"
+  },
+  "en": {
+    "order": 46,
+    "url_slug": "baby-spinach",
+    "name": "Baby Spinach",
+    "latin": "Spinacia oleracea",
+    "short": "Small, tender spinach leaves with a mild flavour.",
+    "description": "Small, tender spinach leaves with a mild flavour. Fold into an omelette or wilt briefly in a pan.",
+    "seo_description": "Griin Baby Spinach. Small, tender spinach leaves with a mild flavour.",
+    "image": "/img/griin-bebek-ispanak.jpg",
+    "uses": [
+      "Omelette",
+      "Salad"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "guclu-yesillikler"
+  }
+}

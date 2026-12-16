@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 25,
+    "url_slug": "paketli-kirmizi-pancar-yapragi",
+    "name": "Kırmızı Pancar Yaprağı",
+    "latin": "",
+    "short": "Bordo damarlı, hafif topraksı aromalı genç yapraklar.",
+    "description": "Bordo damarlı, hafif topraksı aromalı genç yapraklar. Keçi peyniri ve portakal dilimleriyle bir araya getirin.",
+    "seo_description": "Griin Kırmızı Pancar Yaprağı. Bordo damarlı, hafif topraksı aromalı genç yapraklar.",
+    "image": "/img/griin-paketli-kirmizi-pancar-yapragi.webp",
+    "uses": [
+      "Salata",
+      "Sote"
+    ],
+    "weight": "75 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Tüketmeden önce yıkayınız.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  },
+  "en": {
+    "order": 25,
+    "url_slug": "packed-red-beet-leaves",
+    "name": "Red Beet Leaves",
+    "latin": "",
+    "short": "Young leaves with burgundy veins and a mild earthy flavour.",
+    "description": "Young leaves with burgundy veins and a mild earthy flavour. Serve with goat cheese and orange segments.",
+    "seo_description": "Griin Red Beet Leaves. Young leaves with burgundy veins and a mild earthy flavour.",
+    "image": "/img/griin-paketli-kirmizi-pancar-yapragi.webp",
+    "uses": [
+      "Salad",
+      "Sauté"
+    ],
+    "weight": "75 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Wash before eating.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  }
+}

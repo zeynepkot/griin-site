@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 27,
+    "url_slug": "paketli-yesil-kale",
+    "name": "Yeşil Kale Yaprağı",
+    "latin": "",
+    "short": "Koyu yeşil, dolgun ve kıvrımlı yapraklar.",
+    "description": "Koyu yeşil, dolgun ve kıvrımlı yapraklar. Sarımsakla kısa süre soteleyin veya çorbaya ekleyin.",
+    "seo_description": "Griin Yeşil Kale Yaprağı. Koyu yeşil, dolgun ve kıvrımlı yapraklar.",
+    "image": "/img/griin-paketli-yesil-kale.webp",
+    "uses": [
+      "Sote",
+      "Çorba"
+    ],
+    "weight": "100 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Tüketmeden önce yıkayınız.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  },
+  "en": {
+    "order": 27,
+    "url_slug": "packed-green-kale",
+    "name": "Green Kale Leaves",
+    "latin": "",
+    "short": "Substantial, curly leaves with a deep green colour.",
+    "description": "Substantial, curly leaves with a deep green colour. Sauté briefly with garlic or stir into soup.",
+    "seo_description": "Griin Green Kale Leaves. Substantial, curly leaves with a deep green colour.",
+    "image": "/img/griin-paketli-yesil-kale.webp",
+    "uses": [
+      "Sauté",
+      "Soup"
+    ],
+    "weight": "100 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Wash before eating.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  }
+}

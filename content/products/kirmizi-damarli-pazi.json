@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 34,
+    "url_slug": "kirmizi-damarli-pazi",
+    "name": "Kırmızı Damarlı Pazı",
+    "latin": "Beta vulgaris",
+    "short": "Kırmızı saplı, geniş ve koyu yeşil yapraklar.",
+    "description": "Kırmızı saplı, geniş ve koyu yeşil yapraklar. Sapları önce soteleyin, ardından yaprakları ekleyin.",
+    "seo_description": "Griin Kırmızı Damarlı Pazı. Kırmızı saplı, geniş ve koyu yeşil yapraklar.",
+    "image": "/img/griin-kirmizi-damarli-pazi.jpg",
+    "uses": [
+      "Salata",
+      "Sote"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "guclu-yesillikler"
+  },
+  "en": {
+    "order": 34,
+    "url_slug": "red-veined-chard",
+    "name": "Red-veined Chard",
+    "latin": "Beta vulgaris",
+    "short": "Broad green leaves with vivid red stems.",
+    "description": "Broad green leaves with vivid red stems. Sauté the stems first, then add the leaves.",
+    "seo_description": "Griin Red-veined Chard. Broad green leaves with vivid red stems.",
+    "image": "/img/griin-kirmizi-damarli-pazi.jpg",
+    "uses": [
+      "Salad",
+      "Sauté"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "guclu-yesillikler"
+  }
+}

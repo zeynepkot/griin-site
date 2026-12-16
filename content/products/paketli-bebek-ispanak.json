@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 30,
+    "url_slug": "paketli-bebek-ispanak",
+    "name": "Bebek Ispanak",
+    "latin": "",
+    "short": "Küçük, yumuşak ve hafif lezzetli ıspanak yaprakları.",
+    "description": "Küçük, yumuşak ve hafif lezzetli ıspanak yaprakları. Omletin içine ekleyin veya tavada birkaç dakika çevirin.",
+    "seo_description": "Griin Bebek Ispanak. Küçük, yumuşak ve hafif lezzetli ıspanak yaprakları.",
+    "image": "/img/griin-paketli-bebek-ispanak.webp",
+    "uses": [
+      "Omlet",
+      "Salata"
+    ],
+    "weight": "75 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Tüketmeden önce yıkayınız.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  },
+  "en": {
+    "order": 30,
+    "url_slug": "packed-baby-spinach",
+    "name": "Baby Spinach",
+    "latin": "",
+    "short": "Small, tender spinach leaves with a mild flavour.",
+    "description": "Small, tender spinach leaves with a mild flavour. Fold into an omelette or wilt briefly in a pan.",
+    "seo_description": "Griin Baby Spinach. Small, tender spinach leaves with a mild flavour.",
+    "image": "/img/griin-paketli-bebek-ispanak.webp",
+    "uses": [
+      "Omelette",
+      "Salad"
+    ],
+    "weight": "75 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Wash before eating.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  }
+}

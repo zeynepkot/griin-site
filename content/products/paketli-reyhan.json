@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 29,
+    "url_slug": "paketli-reyhan",
+    "name": "Taze Reyhan",
+    "latin": "",
+    "short": "Yoğun kokulu, mor reyhan yaprakları.",
+    "description": "Yoğun kokulu, mor reyhan yaprakları. Soğuk reyhan şerbetinde veya domates salatasında deneyin.",
+    "seo_description": "Griin Taze Reyhan. Yoğun kokulu, mor reyhan yaprakları.",
+    "image": "/img/griin-paketli-reyhan.webp",
+    "uses": [
+      "İçecek",
+      "Salata"
+    ],
+    "weight": "25 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Tüketmeden önce yıkayınız.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  },
+  "en": {
+    "order": 29,
+    "url_slug": "packed-purple-basil",
+    "name": "Fresh Purple Basil",
+    "latin": "",
+    "short": "Purple basil leaves with a pronounced fragrance.",
+    "description": "Purple basil leaves with a pronounced fragrance. Try it in chilled basil cordial or a tomato salad.",
+    "seo_description": "Griin Fresh Purple Basil. Purple basil leaves with a pronounced fragrance.",
+    "image": "/img/griin-paketli-reyhan.webp",
+    "uses": [
+      "Drinks",
+      "Salad"
+    ],
+    "weight": "25 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Wash before eating.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  }
+}

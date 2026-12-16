@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 41,
+    "url_slug": "kirmizi-pancar-yapragi",
+    "name": "Kırmızı Pancar Yaprağı",
+    "latin": "Beta vulgaris",
+    "short": "Bordo damarlı, hafif topraksı aromalı genç yapraklar.",
+    "description": "Bordo damarlı, hafif topraksı aromalı genç yapraklar. Keçi peyniri ve portakal dilimleriyle bir araya getirin.",
+    "seo_description": "Griin Kırmızı Pancar Yaprağı. Bordo damarlı, hafif topraksı aromalı genç yapraklar.",
+    "image": "/img/griin-kirmizi-pancar-bordo.jpg",
+    "uses": [
+      "Salata",
+      "Sote"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "guclu-yesillikler"
+  },
+  "en": {
+    "order": 41,
+    "url_slug": "red-beet-leaves",
+    "name": "Red Beet Leaves",
+    "latin": "Beta vulgaris",
+    "short": "Young leaves with burgundy veins and a mild earthy flavour.",
+    "description": "Young leaves with burgundy veins and a mild earthy flavour. Serve with goat cheese and orange segments.",
+    "seo_description": "Griin Red Beet Leaves. Young leaves with burgundy veins and a mild earthy flavour.",
+    "image": "/img/griin-kirmizi-pancar-bordo.jpg",
+    "uses": [
+      "Salad",
+      "Sauté"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "guclu-yesillikler"
+  }
+}

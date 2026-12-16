@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 40,
+    "url_slug": "sap-kereviz",
+    "name": "Sap Kereviz",
+    "latin": "Apium graveolens",
+    "short": "Sulu, çıtır saplar ve kokulu yapraklar.",
+    "description": "Sulu, çıtır saplar ve kokulu yapraklar. Sapları elmalı salataya ince ince doğrayın. Yaprakları çorbaya ekleyin.",
+    "seo_description": "Griin Sap Kereviz. Sulu, çıtır saplar ve kokulu yapraklar.",
+    "image": "/img/griin-sap-kereviz.jpg",
+    "uses": [
+      "Çorba",
+      "Salata"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "guclu-yesillikler"
+  },
+  "en": {
+    "order": 40,
+    "url_slug": "celery",
+    "name": "Celery",
+    "latin": "Apium graveolens",
+    "short": "Juicy, crunchy stalks with fragrant leaves.",
+    "description": "Juicy, crunchy stalks with fragrant leaves. Thinly slice the stalks for apple salad and use the leaves in soup.",
+    "seo_description": "Griin Celery. Juicy, crunchy stalks with fragrant leaves.",
+    "image": "/img/griin-sap-kereviz.jpg",
+    "uses": [
+      "Soup",
+      "Salad"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "guclu-yesillikler"
+  }
+}

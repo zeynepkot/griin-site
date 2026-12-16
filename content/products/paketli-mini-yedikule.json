@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 23,
+    "url_slug": "paketli-mini-yedikule",
+    "name": "Mini Yedikule Marul",
+    "latin": "",
+    "short": "Küçük başlı, gevrek yapraklı iki mini marul.",
+    "description": "Küçük başlı, gevrek yapraklı iki mini marul. Yaprakları tek tek ayırıp içlerine yoğurtlu bir meze koyabilirsiniz.",
+    "seo_description": "Griin Mini Yedikule Marul. Küçük başlı, gevrek yapraklı iki mini marul.",
+    "image": "/img/griin-paketli-mini-yedikule.webp",
+    "uses": [
+      "Salata",
+      "Sandviç"
+    ],
+    "weight": "2 adet",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Tüketmeden önce yıkayınız.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  },
+  "en": {
+    "order": 23,
+    "url_slug": "packed-mini-romaine",
+    "name": "Mini Romaine Lettuce",
+    "latin": "",
+    "short": "Two compact heads with crisp leaves.",
+    "description": "Two compact heads with crisp leaves. Separate the leaves and fill each one with a spoonful of yogurt dip.",
+    "seo_description": "Griin Mini Romaine Lettuce. Two compact heads with crisp leaves.",
+    "image": "/img/griin-paketli-mini-yedikule.webp",
+    "uses": [
+      "Salad",
+      "Sandwiches"
+    ],
+    "weight": "2 heads",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Wash before eating.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  }
+}

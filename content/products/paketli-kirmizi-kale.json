@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 26,
+    "url_slug": "paketli-kirmizi-kale",
+    "name": "Kırmızı Kale Yaprağı",
+    "latin": "",
+    "short": "Mor tonlarda, kıvırcık ve diri kale yaprakları.",
+    "description": "Mor tonlarda, kıvırcık ve diri kale yaprakları. İnce şeritler halinde kesip zeytinyağı ve limonla ovun.",
+    "seo_description": "Griin Kırmızı Kale Yaprağı. Mor tonlarda, kıvırcık ve diri kale yaprakları.",
+    "image": "/img/griin-paketli-kirmizi-kale.webp",
+    "uses": [
+      "Salata",
+      "Sote"
+    ],
+    "weight": "100 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Tüketmeden önce yıkayınız.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  },
+  "en": {
+    "order": 26,
+    "url_slug": "packed-red-kale",
+    "name": "Red Kale Leaves",
+    "latin": "",
+    "short": "Firm, curly kale leaves in shades of purple.",
+    "description": "Firm, curly kale leaves in shades of purple. Slice into ribbons and massage with lemon and olive oil.",
+    "seo_description": "Griin Red Kale Leaves. Firm, curly kale leaves in shades of purple.",
+    "image": "/img/griin-paketli-kirmizi-kale.webp",
+    "uses": [
+      "Salad",
+      "Sauté"
+    ],
+    "weight": "100 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Wash before eating.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 32,
+    "url_slug": "yesil-palamut",
+    "name": "Yeşil Palamut Marul",
+    "latin": "Lactuca sativa",
+    "short": "Yumuşak, meşe yaprağı biçimli yeşil marul.",
+    "description": "Yumuşak, meşe yaprağı biçimli yeşil marul. Hafif bir sosla servis edin veya sandviçlere ekleyin.",
+    "seo_description": "Griin Yeşil Palamut Marul. Yumuşak, meşe yaprağı biçimli yeşil marul.",
+    "image": "/img/griin-yesil-palamut-yeni.jpg",
+    "uses": [
+      "Salata",
+      "Garnitür"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "marullar"
+  },
+  "en": {
+    "order": 32,
+    "url_slug": "green-oakleaf",
+    "name": "Green Oakleaf Lettuce",
+    "latin": "Lactuca sativa",
+    "short": "Soft green lettuce with oak-shaped leaves.",
+    "description": "Soft green lettuce with oak-shaped leaves. Serve with a light dressing or layer into sandwiches.",
+    "seo_description": "Griin Green Oakleaf Lettuce. Soft green lettuce with oak-shaped leaves.",
+    "image": "/img/griin-yesil-palamut-yeni.jpg",
+    "uses": [
+      "Salad",
+      "Sides"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "marullar"
+  }
+}

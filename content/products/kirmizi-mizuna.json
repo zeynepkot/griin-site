@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 33,
+    "url_slug": "kirmizi-mizuna",
+    "name": "Kırmızı Mizuna",
+    "latin": "Brassica rapa",
+    "short": "İnce, tırtıklı yapraklarda hafif hardal aroması.",
+    "description": "İnce, tırtıklı yapraklarda hafif hardal aroması. Susamlı bir sosla noodle üzerine ekleyin.",
+    "seo_description": "Griin Kırmızı Mizuna. İnce, tırtıklı yapraklarda hafif hardal aroması.",
+    "image": "/img/griin-kirmizi-mizuna.jpg",
+    "uses": [
+      "Salata",
+      "Garnitür"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "asya-yesillikleri"
+  },
+  "en": {
+    "order": 33,
+    "url_slug": "red-mizuna",
+    "name": "Red Mizuna",
+    "latin": "Brassica rapa",
+    "short": "Finely serrated leaves with a mild mustard flavour.",
+    "description": "Finely serrated leaves with a mild mustard flavour. Top noodles with red mizuna and a sesame dressing.",
+    "seo_description": "Griin Red Mizuna. Finely serrated leaves with a mild mustard flavour.",
+    "image": "/img/griin-kirmizi-mizuna.jpg",
+    "uses": [
+      "Salad",
+      "Sides"
+    ],
+    "weight": "",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "asya-yesillikleri"
+  }
+}

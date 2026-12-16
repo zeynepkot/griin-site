@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 22,
+    "url_slug": "paketli-akdeniz-yesilligi-salatasi",
+    "name": "Akdeniz Yeşilliği Salatası",
+    "latin": "",
+    "short": "Yeşil ve kırmızı yapraklardan oluşan çıtır salata karışımı.",
+    "description": "Yeşil ve kırmızı yapraklardan oluşan çıtır salata karışımı. Limon ve zeytinyağıyla harmanlayıp ızgara balığın yanında servis edin.",
+    "seo_description": "Griin Akdeniz Yeşilliği Salatası. Yeşil ve kırmızı yapraklardan oluşan çıtır salata karışımı.",
+    "image": "/img/griin-paketli-akdeniz-yesilligi-salatasi.webp",
+    "uses": [
+      "Salata",
+      "Garnitür"
+    ],
+    "weight": "500 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Tüketmeden önce yıkayınız.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  },
+  "en": {
+    "order": 22,
+    "url_slug": "packed-mediterranean-greens",
+    "name": "Mediterranean Greens",
+    "latin": "",
+    "short": "A crisp mix of green and red salad leaves.",
+    "description": "A crisp mix of green and red salad leaves. Toss with lemon and olive oil and serve alongside grilled fish.",
+    "seo_description": "Griin Mediterranean Greens. A crisp mix of green and red salad leaves.",
+    "image": "/img/griin-paketli-akdeniz-yesilligi-salatasi.webp",
+    "uses": [
+      "Salad",
+      "Sides"
+    ],
+    "weight": "500 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Wash before eating.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  }
+}

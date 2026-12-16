@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 24,
+    "url_slug": "paketli-sap-kereviz",
+    "name": "Sap Kereviz",
+    "latin": "",
+    "short": "Sulu, çıtır saplar ve kokulu yapraklar.",
+    "description": "Sulu, çıtır saplar ve kokulu yapraklar. Sapları elmalı salataya ince ince doğrayın. Yaprakları çorbaya ekleyin.",
+    "seo_description": "Griin Sap Kereviz. Sulu, çıtır saplar ve kokulu yapraklar.",
+    "image": "/img/griin-paketli-sap-kereviz.webp",
+    "uses": [
+      "Çorba",
+      "Salata"
+    ],
+    "weight": "1 adet",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Tüketmeden önce yıkayınız.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  },
+  "en": {
+    "order": 24,
+    "url_slug": "packed-celery",
+    "name": "Celery",
+    "latin": "",
+    "short": "Juicy, crunchy stalks with fragrant leaves.",
+    "description": "Juicy, crunchy stalks with fragrant leaves. Thinly slice the stalks for apple salad and use the leaves in soup.",
+    "seo_description": "Griin Celery. Juicy, crunchy stalks with fragrant leaves.",
+    "image": "/img/griin-paketli-sap-kereviz.webp",
+    "uses": [
+      "Soup",
+      "Salad"
+    ],
+    "weight": "1 bunch",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Wash before eating.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  }
+}

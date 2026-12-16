@@ -1,0 +1,44 @@
+{
+  "tr": {
+    "order": 28,
+    "url_slug": "paketli-feslegen",
+    "name": "Taze Fesleğen",
+    "latin": "",
+    "short": "Tatlı kokulu, parlak yeşil fesleğen yaprakları.",
+    "description": "Tatlı kokulu, parlak yeşil fesleğen yaprakları. Domatesli makarnaya servis sırasında ekleyin veya pesto hazırlayın.",
+    "seo_description": "Griin Taze Fesleğen. Tatlı kokulu, parlak yeşil fesleğen yaprakları.",
+    "image": "/img/griin-paketli-feslegen.webp",
+    "uses": [
+      "Pesto",
+      "Makarna"
+    ],
+    "weight": "25 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Tüketmeden önce yıkayınız.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  },
+  "en": {
+    "order": 28,
+    "url_slug": "packed-basil",
+    "name": "Fresh Basil",
+    "latin": "",
+    "short": "Bright green basil leaves with a sweet aroma.",
+    "description": "Bright green basil leaves with a sweet aroma. Scatter over tomato pasta just before serving or blend into pesto.",
+    "seo_description": "Griin Fresh Basil. Bright green basil leaves with a sweet aroma.",
+    "image": "/img/griin-paketli-feslegen.webp",
+    "uses": [
+      "Pesto",
+      "Pasta"
+    ],
+    "weight": "25 g",
+    "storage": "",
+    "shelf_life": "",
+    "usage_note": "Wash before eating.",
+    "show_nutrition": false,
+    "nutrition": {},
+    "group": "paketli-yesillikler"
+  }
+}
