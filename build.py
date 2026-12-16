@@ -609,12 +609,12 @@ class Site:
   <div class="sec-head" style="margin:0;min-width:0"><p class="eyebrow">{e(pg.get('eyebrow'))}</p><h1 style="font-size:clamp(36px,5.5vw,64px)">{e(pg.get('title'))}</h1><p>{e(pg.get('text'))}</p>{direct}
     <div style="margin-top:12px;display:grid;gap:12px;min-width:0">
       <iframe title="Griin Topraksız Tarım — {'Konum' if lang == 'tr' else 'Location'}"
-        src="https://www.google.com/maps?q=37.0225602,30.7230017&amp;hl={lang}&amp;z=16&amp;output=embed"
-        width="100%" height="240" style="border:0;border-radius:var(--r);display:block"
-        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3164.726193112627!2d30.723001699999998!3d37.0225602!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14c387006e62586f%3A0x9aa88127ffa26a04!2sGriin%20Topraks%C4%B1z%20Tar%C4%B1m!5e1!3m2!1s{lang}!2str!4v1797413214297!5m2!1s{lang}!2str"
+        width="100%" height="320" style="border:0;border-radius:var(--r);display:block"
+        loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px">
         <strong>Griin Topraksız Tarım</strong>
-        <a class="details-link" href="https://maps.app.goo.gl/kC5SDh2zemPMakm99" target="_blank" rel="noopener noreferrer">{'Haritada aç' if lang == 'tr' else 'Open in Maps'} ↗</a>
+        <a class="details-link" href="https://maps.app.goo.gl/kC5SDh2zemPMakm99" target="_blank" rel="noopener noreferrer">{'İşletme profilini aç' if lang == 'tr' else 'View business profile'} ↗</a>
       </div>
     </div>
   </div>
