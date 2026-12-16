@@ -61,4 +61,4 @@ B2B teklif ve iletişim formları Netlify'ın **Forms** bölümüne düşer. Net
 - [ ] Besin değerlerini yalnızca laboratuvar sonucu gelince aç (her ürünün ayarında "Besin değerleri tablosunu göster")
 
 ## İleride online mağaza (Shopify / Ikas)
-Mağaza açıldığında linkini **Genel ayarlar → Online mağaza linki** alanına yapıştırman yeterli. "Nereden alınır" sayfasındaki "Yakında" etiketi o zaman "Mağazaya git" butonuna dönüşür.
+Mağaza açıldığında linkini **Genel ayarlar → Online mağaza linki** alanına yapıştırman yeterli. "Nereden alınır" sayfasındaki "Yakında" etiketi o zaman "Mağazaya git" butonuna dönüşür. 
