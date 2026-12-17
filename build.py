@@ -259,7 +259,7 @@ class Site:
 <link rel="stylesheet" href="/css/site.css">
 <style>
 .hero-img img[src="/img/griin-akdeniz.png"] {{height:auto;object-fit:contain;border-radius:0;background:transparent;mix-blend-mode:multiply}}
-.hero-img img[src="/img/uploads/griin-akdeniz-150g.png"] {{height:auto;aspect-ratio:auto;object-fit:contain;border-radius:0;background:transparent;mix-blend-mode:normal;clip-path:inset(1.6% 6.8% 4.1% 6.8% round 15%)}}
+.hero-img img[src="/img/uploads/griin-akdeniz-150g.png"] {{height:auto;aspect-ratio:auto 1272/1237;object-fit:contain;border-radius:0;background:transparent;mix-blend-mode:normal;clip-path:inset(1.6% 6.8% 4.1% 6.8% round 15%)}}
 .card-media img[src^="/img/griin-"] {{object-fit:contain;background:white}}
 .card-media img[src^="/img/griin-paketli-"] {{aspect-ratio:1;padding:12px;box-sizing:border-box}}
 #paketli-yesillikler {{scroll-margin-top:96px}}
